@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T06:55:02.412Z",
+  "updatedAt": "2026-11-29T20:18:11.316Z",
   "sector": "agonisti",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html",
@@ -4360,7 +4360,7 @@
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMzMyLnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwMzMyLnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150332:1°-meeting-centocampi-piscina-intercomunale-larciano-lamporecchio.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -4553,7 +4553,7 @@
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMjE5LnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwMjE5LnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150219:3°-trofeo-winter-swim-challenge.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -5597,7 +5597,7 @@
       "organizzazione": "A.S.D. SWIMMING CLUB QUATTRO STAR",
       "impianto": "CENTRO FEDERALE - VALCO SAN PAOLO",
       "indirizzo": "VIA MARIO AGENO, 7 - Roma (RM)",
-      "iscrizioni": "18/11 - 29/11",
+      "iscrizioni": "18/11 - 30/11",
       "tempiLimite": "NO",
       "info": {
         "Competizione": "Extrafederale",
@@ -5607,7 +5607,7 @@
         "Sede": "VIA MARIO AGENO, 7 - Roma (RM)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Assoluti",
-        "Inizio/Chiusura iscrizioni": "18/11 - 29/11",
+        "Inizio/Chiusura iscrizioni": "18/11 - 30/11",
         "Tempi Limite": "NO"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNzEwLnBkZg==",
@@ -9783,7 +9783,7 @@
       "organizzazione": "A.S.D. STRADIVARI NUOTO",
       "impianto": "PISCINA COMUNALE CREMONA",
       "indirizzo": "PIAZZALE AZZURRI D'ITALIA, SNC - Cremona (CR)",
-      "iscrizioni": "28/11 - 28/11",
+      "iscrizioni": "05/12 - 27/03",
       "tempiLimite": "SI",
       "info": {
         "Competizione": "Extrafederale",
@@ -9793,7 +9793,7 @@
         "Sede": "PIAZZALE AZZURRI D'ITALIA, SNC - Cremona (CR)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Esordienti B, Assoluti",
-        "Inizio/Chiusura iscrizioni": "28/11 - 28/11",
+        "Inizio/Chiusura iscrizioni": "05/12 - 27/03",
         "Tempi Limite": "SI"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNjQzLnBkZg==",
