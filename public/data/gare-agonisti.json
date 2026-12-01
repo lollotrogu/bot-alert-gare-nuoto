@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-11-30T07:40:13.782Z",
+  "updatedAt": "2026-12-01T01:40:23.242Z",
   "sector": "agonisti",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html",
-  "count": 321,
+  "count": 326,
   "detailErrors": 0,
   "events": [
     {
@@ -3941,7 +3941,7 @@
       },
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwNjg4LnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150688:evento.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -3973,7 +3973,7 @@
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNTIwLnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwNTIwLnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150520:evento.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -4037,7 +4037,7 @@
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNTIyLnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwNTIyLnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150522:evento.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -4069,7 +4069,7 @@
       },
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwNzI1LnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150725:2ª-prova-regionale-di-categoria-in-v-corta-sic-occidentale.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -4101,7 +4101,7 @@
       },
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwNzI0LnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150724:2ª-prova-regionale-di-categoria-in-v-corta-sic-orientale.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -4174,7 +4174,7 @@
       "id": "150204",
       "title": "II Prova Regionale Esordienti AB Concentramenti Genova",
       "dateStart": "2026-11-28",
-      "dateEnd": "2026-12-29",
+      "dateEnd": "2026-11-29",
       "citta": "Genova",
       "provincia": "GE",
       "comitato": "liguria",
@@ -4198,7 +4198,7 @@
       },
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwMjA0LnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150204:ii-prova-regionale-esordienti-ab-concentramenti-genova.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -4230,7 +4230,7 @@
       },
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwMjA1LnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150205:ii-prova-regionale-esordienti-ab-concentramenti-ponente-e-levante.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -4392,7 +4392,7 @@
       },
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwMjk0LnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150294:2a-giornata-attività-di-categoria-belluno-treviso-1.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -4424,7 +4424,7 @@
       },
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwMjk1LnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150295:2a-giornata-attività-di-categoria-venezia-1.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -4456,7 +4456,7 @@
       },
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwNDcwLnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150470:2a-giornata-attività-esordienti-belluno-treviso-1.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -4488,7 +4488,7 @@
       },
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwNDcxLnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150471:2a-giornata-attività-esordienti-belluno-treviso-2.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -4520,7 +4520,7 @@
       },
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwNDcyLnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150472:2a-giornata-attività-esordienti-venezia-2.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -4617,7 +4617,7 @@
       },
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwNDQ1LnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150445:grand-prix-esordienti-b-1-tappa.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -4650,7 +4650,7 @@
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMjExLnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwMjExLnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150211:ii°-memorial-franco-sodano.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -4810,7 +4810,7 @@
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNzg5LnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwNzg5LnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150789:seconda-tappa-coppa-los-angeles.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -4956,7 +4956,7 @@
       "organizzazione": "TEAM CENTRO ITALIA ASSOCIAZIONE SPORTIVA DILETTANTISTICA",
       "impianto": "PISCINA COMUNALE AVEZZANO CENTRO ITALIA NUOTO",
       "indirizzo": "VIA SAN JOSEMARIA ESCRIVIA', snc - Avezzano (AQ)",
-      "iscrizioni": "30/09 - 28/11",
+      "iscrizioni": "30/09 - 29/11",
       "tempiLimite": "NO",
       "info": {
         "Competizione": "Extrafederale",
@@ -4966,7 +4966,7 @@
         "Sede": "VIA SAN JOSEMARIA ESCRIVIA', snc - Avezzano (AQ)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Esordienti A, Esordienti B, Assoluti",
-        "Inizio/Chiusura iscrizioni": "30/09 - 28/11",
+        "Inizio/Chiusura iscrizioni": "30/09 - 29/11",
         "Tempi Limite": "NO"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMTk0LnBkZg==",
@@ -5597,7 +5597,7 @@
       "organizzazione": "A.S.D. SWIMMING CLUB QUATTRO STAR",
       "impianto": "CENTRO FEDERALE - VALCO SAN PAOLO",
       "indirizzo": "VIA MARIO AGENO, 7 - Roma (RM)",
-      "iscrizioni": "18/11 - 30/11",
+      "iscrizioni": "18/11 - 01/12",
       "tempiLimite": "NO",
       "info": {
         "Competizione": "Extrafederale",
@@ -5607,7 +5607,7 @@
         "Sede": "VIA MARIO AGENO, 7 - Roma (RM)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Assoluti",
-        "Inizio/Chiusura iscrizioni": "18/11 - 30/11",
+        "Inizio/Chiusura iscrizioni": "18/11 - 01/12",
         "Tempi Limite": "NO"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNzEwLnBkZg==",
@@ -5695,7 +5695,7 @@
       "organizzazione": "NUOTO VENEZIA S.S.D. A.R.L.",
       "impianto": "PISCINA DEL CENTRO - MESTRE",
       "indirizzo": "VIA CIRCONVALLAZIONE, 53 - Venezia (VE)",
-      "iscrizioni": "03/12 - 03/12",
+      "iscrizioni": "02/12 - 03/12",
       "tempiLimite": "SI",
       "info": {
         "Competizione": "Extrafederale",
@@ -5705,7 +5705,7 @@
         "Sede": "VIA CIRCONVALLAZIONE, 53 - Venezia (VE)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Assoluti",
-        "Inizio/Chiusura iscrizioni": "03/12 - 03/12",
+        "Inizio/Chiusura iscrizioni": "02/12 - 03/12",
         "Tempi Limite": "SI"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNDM3LnBkZg==",
@@ -5875,6 +5875,38 @@
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
     {
+      "id": "150860",
+      "title": "Campionato Regionale Assoluto Invernale in vasca corta",
+      "dateStart": "2026-12-12",
+      "dateEnd": "2026-12-13",
+      "citta": "Paternò",
+      "provincia": "CT",
+      "comitato": "sicilia",
+      "vasca": "Vasca da 25m",
+      "tipo": "Federale",
+      "categorie": "Assoluti",
+      "organizzazione": "COMITATO REGIONALE SICILIA",
+      "impianto": "PISCINA COMUNALE PATERNO' GIOVANNI PAOLO II",
+      "indirizzo": "CORSO ITALIA, SNC - Paternò (CT)",
+      "iscrizioni": "01/12 - 06/12",
+      "tempiLimite": "SI",
+      "info": {
+        "Competizione": "Federale",
+        "Organizzazione": "COMITATO REGIONALE SICILIA",
+        "Impianto": "PISCINA COMUNALE PATERNO' GIOVANNI PAOLO II",
+        "Sede": "CORSO ITALIA, SNC - Paternò (CT)",
+        "Base Vasca": "25m",
+        "Categorie Ammesse": "Assoluti",
+        "Inizio/Chiusura iscrizioni": "01/12 - 06/12",
+        "Tempi Limite": "SI"
+      },
+      "locandinaUrl": null,
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150860:campionato-regionale-assoluto-invernale-in-vasca-corta.html",
+      "firstSeen": "2026-12-01T01:40:23.242Z"
+    },
+    {
       "id": "150486",
       "title": "ENDURANCE MEETING OPEN",
       "dateStart": "2026-12-12",
@@ -5905,6 +5937,38 @@
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150486:endurance-meeting-open.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
+    },
+    {
+      "id": "150797",
+      "title": "PROVA TEMPI CATEGORIA VALIDO PER CAMPIONATI REGIONALI",
+      "dateStart": "2026-12-12",
+      "dateEnd": "2026-12-13",
+      "citta": "Crotone",
+      "provincia": "KR",
+      "comitato": "calabria",
+      "vasca": "Vasca da 50m",
+      "tipo": "Federale",
+      "categorie": "Assoluti",
+      "organizzazione": "COMITATO REGIONALE CALABRIA",
+      "impianto": "PISCINA COMUNALE CROTONE - CENTRO FEDERALE",
+      "indirizzo": "VIA GIOVANNI PAOLO II, SNC - Crotone (KR)",
+      "iscrizioni": "25/11 - 09/12",
+      "tempiLimite": "NO",
+      "info": {
+        "Competizione": "Federale",
+        "Organizzazione": "COMITATO REGIONALE CALABRIA",
+        "Impianto": "PISCINA COMUNALE CROTONE - CENTRO FEDERALE",
+        "Sede": "VIA GIOVANNI PAOLO II, SNC - Crotone (KR)",
+        "Base Vasca": "50m",
+        "Categorie Ammesse": "Assoluti",
+        "Inizio/Chiusura iscrizioni": "25/11 - 09/12",
+        "Tempi Limite": "NO"
+      },
+      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNzk3LnBkZg==",
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150797:prova-tempi-categoria-valido-per-campionati-regionali.html",
+      "firstSeen": "2026-12-01T01:40:23.242Z"
     },
     {
       "id": "150391",
@@ -6638,7 +6702,7 @@
         "Inizio/Chiusura iscrizioni": "27/11 - 11/12",
         "Tempi Limite": "SI"
       },
-      "locandinaUrl": null,
+      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwODQ4LnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150848:molise-winter-tour-2°-tappa.html",
@@ -6822,7 +6886,7 @@
       "organizzazione": "SPORTING LODI SSDaRL",
       "impianto": "FAUSTINA SPORTING CLUB",
       "indirizzo": "VIA PIERMARINI, 1 - Lodi (LO)",
-      "iscrizioni": "04/11 - 08/12",
+      "iscrizioni": "04/11 - 07/12",
       "tempiLimite": "SI",
       "info": {
         "Competizione": "Extrafederale",
@@ -6832,7 +6896,7 @@
         "Sede": "VIA PIERMARINI, 1 - Lodi (LO)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Esordienti A, Assoluti",
-        "Inizio/Chiusura iscrizioni": "04/11 - 08/12",
+        "Inizio/Chiusura iscrizioni": "04/11 - 07/12",
         "Tempi Limite": "SI"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMzk4LnBkZg==",
@@ -7016,7 +7080,7 @@
       "organizzazione": "NUOTO SCANDICCI 1982 SSD A R.L.",
       "impianto": "NATATORIO PISCINA OLIMPIA",
       "indirizzo": "VIA XXV APRILE, 44 - Colle di Val d'Elsa (SI)",
-      "iscrizioni": "18/11 - 18/11",
+      "iscrizioni": "18/11 - 30/11",
       "tempiLimite": "NO",
       "info": {
         "Competizione": "Extrafederale",
@@ -7026,7 +7090,7 @@
         "Sede": "VIA XXV APRILE, 44 - Colle di Val d'Elsa (SI)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Assoluti",
-        "Inizio/Chiusura iscrizioni": "18/11 - 18/11",
+        "Inizio/Chiusura iscrizioni": "18/11 - 30/11",
         "Tempi Limite": "NO"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMjE1LnBkZg==",
@@ -7067,6 +7131,38 @@
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150237:xxix-gran-premio-shark-xxiv-g-p-master-b.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
+    },
+    {
+      "id": "150806",
+      "title": "- COPPA CADUTI DI BREMA 2026",
+      "dateStart": "2026-12-20",
+      "dateEnd": "2026-12-20",
+      "citta": "Crotone",
+      "provincia": "KR",
+      "comitato": "calabria",
+      "vasca": "Vasca da 50m",
+      "tipo": "Federale",
+      "categorie": "Assoluti",
+      "organizzazione": "COMITATO REGIONALE CALABRIA",
+      "impianto": "PISCINA COMUNALE CROTONE - CENTRO FEDERALE",
+      "indirizzo": "VIA GIOVANNI PAOLO II, SNC - Crotone (KR)",
+      "iscrizioni": "30/11 - 15/12",
+      "tempiLimite": "NO",
+      "info": {
+        "Competizione": "Federale",
+        "Organizzazione": "COMITATO REGIONALE CALABRIA",
+        "Impianto": "PISCINA COMUNALE CROTONE - CENTRO FEDERALE",
+        "Sede": "VIA GIOVANNI PAOLO II, SNC - Crotone (KR)",
+        "Base Vasca": "50m",
+        "Categorie Ammesse": "Assoluti",
+        "Inizio/Chiusura iscrizioni": "30/11 - 15/12",
+        "Tempi Limite": "NO"
+      },
+      "locandinaUrl": null,
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150806:coppa-caduti-di-brema-2026.html",
+      "firstSeen": "2026-12-01T01:40:23.242Z"
     },
     {
       "id": "150402",
@@ -7114,7 +7210,7 @@
       "organizzazione": "AQUAPOLIS S.S.D.R.L.",
       "impianto": "IMPIANTO NATATORIO DI BASSANO DEL GRAPPA - AQUAPOLIS",
       "indirizzo": "VIA CA' DOLFIN, 139 - Bassano del Grappa (VI)",
-      "iscrizioni": "25/11 - 25/11",
+      "iscrizioni": "02/12 - 02/12",
       "tempiLimite": "SI",
       "info": {
         "Competizione": "Extrafederale",
@@ -7124,7 +7220,7 @@
         "Sede": "VIA CA' DOLFIN, 139 - Bassano del Grappa (VI)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Esordienti A, Esordienti B, Assoluti",
-        "Inizio/Chiusura iscrizioni": "25/11 - 25/11",
+        "Inizio/Chiusura iscrizioni": "02/12 - 02/12",
         "Tempi Limite": "SI"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMTYwLnBkZg==",
@@ -7660,7 +7756,7 @@
       "organizzazione": "SPORT CLUB 12 S.S.D.R.L.",
       "impianto": "PISCINA DI ISPRA SPORT CLUB 12",
       "indirizzo": "VIA LEOPARDI, 232 - Ispra (VA)",
-      "iscrizioni": "26/11 - 26/11",
+      "iscrizioni": "30/11 - 01/12",
       "tempiLimite": "SI",
       "info": {
         "Competizione": "Extrafederale",
@@ -7670,7 +7766,7 @@
         "Sede": "VIA LEOPARDI, 232 - Ispra (VA)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Ragazzi, Assoluti",
-        "Inizio/Chiusura iscrizioni": "26/11 - 26/11",
+        "Inizio/Chiusura iscrizioni": "30/11 - 01/12",
         "Tempi Limite": "SI"
       },
       "locandinaUrl": null,
@@ -7944,7 +8040,7 @@
     },
     {
       "id": "150600",
-      "title": "Olgiata 20.12 - 5° memorial Enrico Ornati",
+      "title": "Grand Prix Speedo 2026-2027- 5° Memorial Enrico Ornati",
       "dateStart": "2027-01-09",
       "dateEnd": "2027-01-10",
       "citta": "Roma",
@@ -7972,7 +8068,7 @@
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNjAwLnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
       "risultatiUrl": null,
-      "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150600:olgiata-20-12-5°-memorial-enrico-ornati.html",
+      "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150600:grand-prix-speedo-2026-2027-5°-memorial-enrico-ornati.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
     {
@@ -8333,6 +8429,38 @@
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150626:distanze-lunghe-esordienti-a.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
+    },
+    {
+      "id": "150841",
+      "title": "II GIORNATA CAMPANIA CUP ESORDIENTI A e B",
+      "dateStart": "2027-01-16",
+      "dateEnd": "2027-01-16",
+      "citta": "Napoli",
+      "provincia": "NA",
+      "comitato": "campania",
+      "vasca": "Vasca da 50m",
+      "tipo": "Federale",
+      "categorie": "Esordienti A, Esordienti B",
+      "organizzazione": "COMITATO REGIONALE CAMPANIA",
+      "impianto": "PISCINA FELICE SCANDONE",
+      "indirizzo": "VIALE GIOCHI DEL MEDITERRANEO, SNC - Napoli (NA)",
+      "iscrizioni": "03/12 - 12/01",
+      "tempiLimite": "NO",
+      "info": {
+        "Competizione": "Federale",
+        "Organizzazione": "COMITATO REGIONALE CAMPANIA",
+        "Impianto": "PISCINA FELICE SCANDONE",
+        "Sede": "VIALE GIOCHI DEL MEDITERRANEO, SNC - Napoli (NA)",
+        "Base Vasca": "50m",
+        "Categorie Ammesse": "Esordienti A, Esordienti B",
+        "Inizio/Chiusura iscrizioni": "03/12 - 12/01",
+        "Tempi Limite": "NO"
+      },
+      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwODQxLnBkZg==",
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150841:ii-giornata-campania-cup-esordienti-a-e-b.html",
+      "firstSeen": "2026-12-01T01:40:23.242Z"
     },
     {
       "id": "150403",
@@ -9055,6 +9183,38 @@
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
     {
+      "id": "150782",
+      "title": "3° TROFEO SARDEGNA - QUALIFICAZIONE CAMPIONATO REGIONALE",
+      "dateStart": "2027-02-06",
+      "dateEnd": "2027-02-07",
+      "citta": "Cagliari",
+      "provincia": "CA",
+      "comitato": "sardegna",
+      "vasca": "Vasca da 25m",
+      "tipo": "Federale",
+      "categorie": "Assoluti",
+      "organizzazione": "COMITATO REGIONALE SARDEGNA",
+      "impianto": "PISCINA COMUNALE G.B. SICBALDI (TERRAMAINI)",
+      "indirizzo": "VIA ROBERTO PISANO - LOC. TERRAMAINI, SNC - Cagliari (CA)",
+      "iscrizioni": "01/01 - 31/01",
+      "tempiLimite": "NO",
+      "info": {
+        "Competizione": "Federale",
+        "Organizzazione": "COMITATO REGIONALE SARDEGNA",
+        "Impianto": "PISCINA COMUNALE G.B. SICBALDI (TERRAMAINI)",
+        "Sede": "VIA ROBERTO PISANO - LOC. TERRAMAINI, SNC - Cagliari (CA)",
+        "Base Vasca": "25m",
+        "Categorie Ammesse": "Assoluti",
+        "Inizio/Chiusura iscrizioni": "01/01 - 31/01",
+        "Tempi Limite": "NO"
+      },
+      "locandinaUrl": null,
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150782:3°-trofeo-sardegna-qualificazione-campionato-regionale.html",
+      "firstSeen": "2026-12-01T01:40:23.242Z"
+    },
+    {
       "id": "150835",
       "title": "III TROFEO SISPORT ESORDIENTI",
       "dateStart": "2027-02-06",
@@ -9199,7 +9359,7 @@
       "organizzazione": "TEAM NUOTO MODENA ASSOCIAZIONE SPORTIVA DILETTANTISTICA",
       "impianto": "SASSUOLO PISCINA COMUNALE",
       "indirizzo": "VIA NIEVO, 12 - Sassuolo (MO)",
-      "iscrizioni": "28/11 - 28/11",
+      "iscrizioni": "01/12 - 01/12",
       "tempiLimite": "NO",
       "info": {
         "Competizione": "Extrafederale",
@@ -9209,7 +9369,7 @@
         "Sede": "VIA NIEVO, 12 - Sassuolo (MO)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Assoluti",
-        "Inizio/Chiusura iscrizioni": "28/11 - 28/11",
+        "Inizio/Chiusura iscrizioni": "01/12 - 01/12",
         "Tempi Limite": "NO"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMzI1LnBkZg==",
@@ -9913,7 +10073,7 @@
       "organizzazione": "SOCIETA' SPORTIVA DILETTANTISTICA RARI NANTES TRIESTE",
       "impianto": "PISCINA OLIMPIONICA Bella Italia EFA Village",
       "indirizzo": "VIALE CENTRALE, 29 - Lignano Sabbiadoro (UD)",
-      "iscrizioni": "28/11 - 28/11",
+      "iscrizioni": "30/11 - 30/11",
       "tempiLimite": "NO",
       "info": {
         "Competizione": "Extrafederale",
@@ -9923,7 +10083,7 @@
         "Sede": "VIALE CENTRALE, 29 - Lignano Sabbiadoro (UD)",
         "Base Vasca": "50m",
         "Categorie Ammesse": "Assoluti",
-        "Inizio/Chiusura iscrizioni": "28/11 - 28/11",
+        "Inizio/Chiusura iscrizioni": "30/11 - 30/11",
         "Tempi Limite": "NO"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMzU2LnBkZg==",

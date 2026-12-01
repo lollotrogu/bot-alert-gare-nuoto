@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T07:40:01.687Z",
+  "updatedAt": "2026-12-01T01:40:13.133Z",
   "sector": "master",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html",
@@ -602,7 +602,7 @@
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMTA3LnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwMTA3LnBkZg==",
       "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150107:evento.html",
       "firstSeen": "2026-11-25T13:42:34.440Z"
     },
@@ -662,7 +662,7 @@
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMTA4LnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwMTA4LnBkZg==",
       "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150108:3°-memorial-il-piastra.html",
       "firstSeen": "2026-11-25T13:42:34.440Z"
     },
@@ -692,7 +692,7 @@
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMTExLnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwMTExLnBkZg==",
       "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150111:3°-trofeo-master-tln.html",
       "firstSeen": "2026-11-25T13:42:34.440Z"
     },
@@ -752,7 +752,7 @@
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMTA5LnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwMTA5LnBkZg==",
       "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150109:evento.html",
       "firstSeen": "2026-11-25T13:42:34.440Z"
     },
@@ -1159,7 +1159,7 @@
       "organizzazione": "MANTOVA NUOTO MASTER ASD",
       "impianto": "CENTRO NATATORIO SPORTIVO DUGONI MANTOVA",
       "indirizzo": "VIA MONTE GRAPPA, 8 - Mantova (MN)",
-      "iscrizioni": "15/12 - 11/01 23:45",
+      "iscrizioni": "14/12 - 10/01 23:45",
       "tempiLimite": "SI",
       "info": {
         "Organizzazione": "MANTOVA NUOTO MASTER ASD",
@@ -1167,7 +1167,7 @@
         "Sede": "VIA MONTE GRAPPA, 8 - Mantova (MN)",
         "Base Vasca": "25",
         "Tempi Limite": "SI",
-        "Inizio/Chiusura iscrizioni": "15/12 - 11/01 23:45"
+        "Inizio/Chiusura iscrizioni": "14/12 - 10/01 23:45"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMTcyLnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
