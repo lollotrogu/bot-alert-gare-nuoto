@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-01T01:40:13.133Z",
+  "updatedAt": "2026-12-02T01:55:04.544Z",
   "sector": "master",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html",
-  "count": 47,
+  "count": 48,
   "detailErrors": 0,
   "events": [
     {
@@ -722,7 +722,7 @@
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMTA2LnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwMTA2LnBkZg==",
       "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150106:3°-trofeo-nazionale-master-città-di-matera.html",
       "firstSeen": "2026-11-25T13:42:34.440Z"
     },
@@ -1354,6 +1354,36 @@
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150178:2°-trofeo-città-di-maranello.html",
       "firstSeen": "2026-11-25T13:42:34.440Z"
+    },
+    {
+      "id": "150180",
+      "title": "2° Winter Master",
+      "dateStart": "2027-01-24",
+      "dateEnd": "2027-01-24",
+      "citta": "Cagliari",
+      "provincia": "CA",
+      "comitato": "sardegna",
+      "vasca": "Vasca da 25m",
+      "tipo": "Extrafederale",
+      "categorie": "",
+      "organizzazione": "COMITATO REGIONALE SARDEGNA",
+      "impianto": "PISCINA COMUNALE G.B. SICBALDI (TERRAMAINI)",
+      "indirizzo": "VIA ROBERTO PISANO - LOC. TERRAMAINI, SNC - Cagliari (CA)",
+      "iscrizioni": "09/01 - 16/01 23:45",
+      "tempiLimite": "SI",
+      "info": {
+        "Organizzazione": "COMITATO REGIONALE SARDEGNA",
+        "Impianto": "PISCINA COMUNALE G.B. SICBALDI (TERRAMAINI)",
+        "Sede": "VIA ROBERTO PISANO - LOC. TERRAMAINI, SNC - Cagliari (CA)",
+        "Base Vasca": "25",
+        "Tempi Limite": "SI",
+        "Inizio/Chiusura iscrizioni": "09/01 - 16/01 23:45"
+      },
+      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMTgwLnBkZg==",
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150180:2°-winter-master.html",
+      "firstSeen": "2026-12-02T01:55:04.544Z"
     },
     {
       "id": "150278",
