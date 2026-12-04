@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-03T06:51:12.381Z",
+  "updatedAt": "2026-12-04T07:42:04.003Z",
   "sector": "agonisti",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html",
-  "count": 338,
+  "count": 340,
   "detailErrors": 0,
   "events": [
     {
@@ -3747,7 +3747,7 @@
       },
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwNjk3LnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150697:evento.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -3779,7 +3779,7 @@
       },
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwNjk5LnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150699:evento.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -4682,7 +4682,7 @@
       },
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwNzAyLnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150702:evento.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -4714,7 +4714,7 @@
       },
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwNzA0LnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150704:evento.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -4746,7 +4746,7 @@
       },
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwNzAwLnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150700:evento.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -4778,7 +4778,7 @@
       },
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwNzAxLnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150701:evento.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -5695,7 +5695,7 @@
       "organizzazione": "NUOTO VENEZIA S.S.D. A.R.L.",
       "impianto": "PISCINA DEL CENTRO - MESTRE",
       "indirizzo": "VIA CIRCONVALLAZIONE, 53 - Venezia (VE)",
-      "iscrizioni": "02/12 - 03/12",
+      "iscrizioni": "02/12 - 04/12",
       "tempiLimite": "SI",
       "info": {
         "Competizione": "Extrafederale",
@@ -5705,7 +5705,7 @@
         "Sede": "VIA CIRCONVALLAZIONE, 53 - Venezia (VE)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Assoluti",
-        "Inizio/Chiusura iscrizioni": "02/12 - 03/12",
+        "Inizio/Chiusura iscrizioni": "02/12 - 04/12",
         "Tempi Limite": "SI"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNDM3LnBkZg==",
@@ -6561,7 +6561,7 @@
       "organizzazione": "ESSECI NUOTO SOCIETA' SPORTIVA DILETTANTISTICA A r.l.",
       "impianto": "PISCINA COMUNALE CALENZANO",
       "indirizzo": "VIA DI PRATO, 64 - Calenzano (FI)",
-      "iscrizioni": "21/10 - 07/12",
+      "iscrizioni": "21/10 - 05/12",
       "tempiLimite": "NO",
       "info": {
         "Competizione": "Extrafederale",
@@ -6571,7 +6571,7 @@
         "Sede": "VIA DI PRATO, 64 - Calenzano (FI)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Esordienti A, Esordienti B",
-        "Inizio/Chiusura iscrizioni": "21/10 - 07/12",
+        "Inizio/Chiusura iscrizioni": "21/10 - 05/12",
         "Tempi Limite": "NO"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMjcwLnBkZg==",
@@ -7016,7 +7016,7 @@
       "organizzazione": "A.S.D. SWIMMING CLUB QUATTRO STAR",
       "impianto": "CENTRO FEDERALE - PIETRALATA",
       "indirizzo": "VIA ACHILLE DE ZIGNO, SNC - Roma (RM)",
-      "iscrizioni": "03/12 - 10/12",
+      "iscrizioni": "08/12 - 10/12",
       "tempiLimite": "NO",
       "info": {
         "Competizione": "Extrafederale",
@@ -7026,7 +7026,7 @@
         "Sede": "VIA ACHILLE DE ZIGNO, SNC - Roma (RM)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Assoluti",
-        "Inizio/Chiusura iscrizioni": "03/12 - 10/12",
+        "Inizio/Chiusura iscrizioni": "08/12 - 10/12",
         "Tempi Limite": "NO"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNzExLnBkZg==",
@@ -7754,14 +7754,14 @@
       "tipo": "Federale",
       "categorie": "Assoluti",
       "organizzazione": "COMITATO REGIONALE LOMBARDIA",
-      "impianto": "AQUAMORE GUSSAGO",
+      "impianto": "IMPIANTO LE GOCCE",
       "indirizzo": "VIA STAFFOLI, 16 - Gussago (BS)",
       "iscrizioni": "14/12 - 17/12",
       "tempiLimite": "SI",
       "info": {
         "Competizione": "Federale",
         "Organizzazione": "COMITATO REGIONALE LOMBARDIA",
-        "Impianto": "AQUAMORE GUSSAGO",
+        "Impianto": "IMPIANTO LE GOCCE",
         "Sede": "VIA STAFFOLI, 16 - Gussago (BS)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Assoluti",
@@ -8116,7 +8116,7 @@
       "organizzazione": "FIN PLUS SOCIETA' SPORTIVA DILETTANTISTICA A r.l.",
       "impianto": "CENTRO FEDERALE - PIETRALATA",
       "indirizzo": "VIA ACHILLE DE ZIGNO, SNC - Roma (RM)",
-      "iscrizioni": "25/11 - 20/12",
+      "iscrizioni": "25/11 - 03/12",
       "tempiLimite": "NO",
       "info": {
         "Competizione": "Extrafederale",
@@ -8126,7 +8126,7 @@
         "Sede": "VIA ACHILLE DE ZIGNO, SNC - Roma (RM)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Esordienti A, Esordienti B",
-        "Inizio/Chiusura iscrizioni": "25/11 - 20/12",
+        "Inizio/Chiusura iscrizioni": "25/11 - 03/12",
         "Tempi Limite": "NO"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNjY0LnBkZg==",
@@ -8330,6 +8330,38 @@
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150735:2°-trofeo-esordienti-n-c-milano-solo-prenotati.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
+    },
+    {
+      "id": "150604",
+      "title": "4a Giornata Attività Esordienti Verona Vicenza 1",
+      "dateStart": "2027-01-10",
+      "dateEnd": "2027-01-10",
+      "citta": "Verona",
+      "provincia": "VR",
+      "comitato": "veneto",
+      "vasca": "Vasca da 25m",
+      "tipo": "Federale",
+      "categorie": "Esordienti A, Esordienti B",
+      "organizzazione": "COMITATO REGIONALE VENETO",
+      "impianto": "PISCINA COMUNALE ALBERTO CASTAGNETTI",
+      "indirizzo": "VIA COLONNELLO GALLIANO, 2 - Verona (VR)",
+      "iscrizioni": "31/12 - 07/01",
+      "tempiLimite": "SI",
+      "info": {
+        "Competizione": "Federale",
+        "Organizzazione": "COMITATO REGIONALE VENETO",
+        "Impianto": "PISCINA COMUNALE ALBERTO CASTAGNETTI",
+        "Sede": "VIA COLONNELLO GALLIANO, 2 - Verona (VR)",
+        "Base Vasca": "25m",
+        "Categorie Ammesse": "Esordienti A, Esordienti B",
+        "Inizio/Chiusura iscrizioni": "31/12 - 07/01",
+        "Tempi Limite": "SI"
+      },
+      "locandinaUrl": null,
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150604:4a-giornata-attività-esordienti-verona-vicenza-1.html",
+      "firstSeen": "2026-12-04T07:42:04.003Z"
     },
     {
       "id": "150338",
@@ -8605,7 +8637,7 @@
       "organizzazione": "SOGISPORT S.S.D.R.L",
       "impianto": "SOGISPORT WET LIFE",
       "indirizzo": "VIA GAGGIO, 1 - Nibionno (LC)",
-      "iscrizioni": "04/12 - 05/12",
+      "iscrizioni": "09/12 - 10/12",
       "tempiLimite": "SI",
       "info": {
         "Competizione": "Extrafederale",
@@ -8615,7 +8647,7 @@
         "Sede": "VIA GAGGIO, 1 - Nibionno (LC)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Esordienti A, Esordienti B, Assoluti",
-        "Inizio/Chiusura iscrizioni": "04/12 - 05/12",
+        "Inizio/Chiusura iscrizioni": "09/12 - 10/12",
         "Tempi Limite": "SI"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwODY0LnBkZg==",
@@ -8927,7 +8959,7 @@
       "comitato": "piemonte-valle-d-aosta",
       "vasca": "Vasca da 25m",
       "tipo": "Federale",
-      "categorie": "Assoluti",
+      "categorie": "Seniores, Cadetti, Juniores, Ragazzi",
       "organizzazione": "COMITATO REGIONALE PIEMONTE",
       "impianto": "PALAZZO DEL NUOTO",
       "indirizzo": "VIA FILADELFIA, 89 - Torino (TO)",
@@ -8939,7 +8971,7 @@
         "Impianto": "PALAZZO DEL NUOTO",
         "Sede": "VIA FILADELFIA, 89 - Torino (TO)",
         "Base Vasca": "25m",
-        "Categorie Ammesse": "Assoluti",
+        "Categorie Ammesse": "Seniores, Cadetti, Juniores, Ragazzi",
         "Inizio/Chiusura iscrizioni": "06/01 - 13/01",
         "Tempi Limite": "SI"
       },
@@ -10367,7 +10399,7 @@
       "organizzazione": "SOCIETA' SPORTIVA DILETTANTISTICA RARI NANTES TRIESTE",
       "impianto": "PISCINA OLIMPIONICA Bella Italia EFA Village",
       "indirizzo": "VIALE CENTRALE, 29 - Lignano Sabbiadoro (UD)",
-      "iscrizioni": "01/12 - 01/12",
+      "iscrizioni": "03/12 - 03/12",
       "tempiLimite": "NO",
       "info": {
         "Competizione": "Extrafederale",
@@ -10377,7 +10409,7 @@
         "Sede": "VIALE CENTRALE, 29 - Lignano Sabbiadoro (UD)",
         "Base Vasca": "50m",
         "Categorie Ammesse": "Assoluti",
-        "Inizio/Chiusura iscrizioni": "01/12 - 01/12",
+        "Inizio/Chiusura iscrizioni": "03/12 - 03/12",
         "Tempi Limite": "NO"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMzU2LnBkZg==",
@@ -10776,6 +10808,39 @@
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150766:festa-della-velocità-2027.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
+    },
+    {
+      "id": "149266",
+      "title": "15° Trofeo CANOVASPORT - 10° Meeting CITTA' DI MONSELICE",
+      "dateStart": "2027-06-12",
+      "dateEnd": "2027-06-12",
+      "citta": "Monselice",
+      "provincia": "PD",
+      "comitato": "veneto",
+      "vasca": "Vasca da 50m",
+      "tipo": "Extrafederale",
+      "categorie": "Esordienti A, Esordienti B, Assoluti",
+      "organizzazione": "AMATORI NUOTO S.S.D. A R.L.",
+      "impianto": "PISCINA COMUNALE MONSELICE",
+      "indirizzo": "VIA CARRUBBIO, 134 - Monselice (PD)",
+      "iscrizioni": "01/12 - 06/06",
+      "tempiLimite": "SI",
+      "info": {
+        "Competizione": "Extrafederale",
+        "Comitato": "COMITATO REGIONALE VENETO",
+        "Organizzazione": "AMATORI NUOTO S.S.D. A R.L.",
+        "Impianto": "PISCINA COMUNALE MONSELICE",
+        "Sede": "VIA CARRUBBIO, 134 - Monselice (PD)",
+        "Base Vasca": "50m",
+        "Categorie Ammesse": "Esordienti A, Esordienti B, Assoluti",
+        "Inizio/Chiusura iscrizioni": "01/12 - 06/06",
+        "Tempi Limite": "SI"
+      },
+      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTQ5MjY2LnBkZg==",
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/149266:15°-trofeo-canovasport-10°-meeting-citta-di-monselice.html",
+      "firstSeen": "2026-12-04T07:42:04.003Z"
     },
     {
       "id": "150411",
