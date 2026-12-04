@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:42:04.003Z",
+  "updatedAt": "2026-12-04T20:38:12.815Z",
   "sector": "agonisti",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html",
@@ -4956,7 +4956,7 @@
       "organizzazione": "TEAM CENTRO ITALIA ASSOCIAZIONE SPORTIVA DILETTANTISTICA",
       "impianto": "PISCINA COMUNALE AVEZZANO CENTRO ITALIA NUOTO",
       "indirizzo": "VIA SAN JOSEMARIA ESCRIVIA', snc - Avezzano (AQ)",
-      "iscrizioni": "30/09 - 29/11",
+      "iscrizioni": "30/09 - 04/12",
       "tempiLimite": "NO",
       "info": {
         "Competizione": "Extrafederale",
@@ -4966,7 +4966,7 @@
         "Sede": "VIA SAN JOSEMARIA ESCRIVIA', snc - Avezzano (AQ)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Esordienti A, Esordienti B, Assoluti",
-        "Inizio/Chiusura iscrizioni": "30/09 - 29/11",
+        "Inizio/Chiusura iscrizioni": "30/09 - 04/12",
         "Tempi Limite": "NO"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMTk0LnBkZg==",
@@ -5695,7 +5695,7 @@
       "organizzazione": "NUOTO VENEZIA S.S.D. A.R.L.",
       "impianto": "PISCINA DEL CENTRO - MESTRE",
       "indirizzo": "VIA CIRCONVALLAZIONE, 53 - Venezia (VE)",
-      "iscrizioni": "02/12 - 04/12",
+      "iscrizioni": "04/12 - 04/12",
       "tempiLimite": "SI",
       "info": {
         "Competizione": "Extrafederale",
@@ -5705,7 +5705,7 @@
         "Sede": "VIA CIRCONVALLAZIONE, 53 - Venezia (VE)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Assoluti",
-        "Inizio/Chiusura iscrizioni": "02/12 - 04/12",
+        "Inizio/Chiusura iscrizioni": "04/12 - 04/12",
         "Tempi Limite": "SI"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNDM3LnBkZg==",
@@ -6852,7 +6852,7 @@
       "organizzazione": "COMITATO REGIONALE ABRUZZO",
       "impianto": "UNIVERSO SPORT CENTER",
       "indirizzo": "SS 16 KM 432, SNC - Silvi (TE)",
-      "iscrizioni": "11/11 - 03/12",
+      "iscrizioni": "11/11 - 04/12",
       "tempiLimite": "NO",
       "info": {
         "Competizione": "Federale",
@@ -6861,7 +6861,7 @@
         "Sede": "SS 16 KM 432, SNC - Silvi (TE)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Esordienti A, Esordienti B",
-        "Inizio/Chiusura iscrizioni": "11/11 - 03/12",
+        "Inizio/Chiusura iscrizioni": "11/11 - 04/12",
         "Tempi Limite": "NO"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMTY0LnBkZg==",
@@ -7275,7 +7275,7 @@
       "organizzazione": "COMITATO REGIONALE CALABRIA",
       "impianto": "PISCINA COMUNALE CROTONE - CENTRO FEDERALE",
       "indirizzo": "VIA GIOVANNI PAOLO II, SNC - Crotone (KR)",
-      "iscrizioni": "30/11 - 15/12",
+      "iscrizioni": "30/11 - 14/12",
       "tempiLimite": "NO",
       "info": {
         "Competizione": "Federale",
@@ -7284,10 +7284,10 @@
         "Sede": "VIA GIOVANNI PAOLO II, SNC - Crotone (KR)",
         "Base Vasca": "50m",
         "Categorie Ammesse": "Assoluti",
-        "Inizio/Chiusura iscrizioni": "30/11 - 15/12",
+        "Inizio/Chiusura iscrizioni": "30/11 - 14/12",
         "Tempi Limite": "NO"
       },
-      "locandinaUrl": null,
+      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwODA2LnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150806:coppa-caduti-di-brema-2026.html",
@@ -10269,7 +10269,7 @@
       "organizzazione": "A.S.D. STRADIVARI NUOTO",
       "impianto": "PISCINA COMUNALE CREMONA",
       "indirizzo": "PIAZZALE AZZURRI D'ITALIA, SNC - Cremona (CR)",
-      "iscrizioni": "05/12 - 27/03",
+      "iscrizioni": "04/12 - 27/03",
       "tempiLimite": "SI",
       "info": {
         "Competizione": "Extrafederale",
@@ -10279,7 +10279,7 @@
         "Sede": "PIAZZALE AZZURRI D'ITALIA, SNC - Cremona (CR)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Esordienti B, Assoluti",
-        "Inizio/Chiusura iscrizioni": "05/12 - 27/03",
+        "Inizio/Chiusura iscrizioni": "04/12 - 27/03",
         "Tempi Limite": "SI"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNjQzLnBkZg==",

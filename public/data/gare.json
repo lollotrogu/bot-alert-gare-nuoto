@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:41:52.481Z",
+  "updatedAt": "2026-12-04T20:37:58.872Z",
   "sector": "master",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html",
@@ -788,7 +788,7 @@
     },
     {
       "id": "150115",
-      "title": "3° Campionato Italiano Master invernale",
+      "title": "4° Campionato Italiano Master invernale",
       "dateStart": "2026-12-06",
       "dateEnd": "2026-12-08",
       "citta": "Napoli",
@@ -812,7 +812,7 @@
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
       "risultatiUrl": null,
-      "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150115:3°-campionato-italiano-master-invernale.html",
+      "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150115:4°-campionato-italiano-master-invernale.html",
       "firstSeen": "2026-11-25T13:42:34.440Z"
     },
     {
@@ -829,7 +829,7 @@
       "organizzazione": "FIN PLUS OSTIA SOCIETA' SPORTIVA DILETTANTISTICA A r.l.",
       "impianto": "CENTRO FEDERALE - OSTIA",
       "indirizzo": "VIA QUINQUEREMI, 100 - Roma (RM)",
-      "iscrizioni": "02/11 - 04/12 20:00",
+      "iscrizioni": "02/11 - 04/12 22:00",
       "tempiLimite": "SI",
       "info": {
         "Organizzazione": "FIN PLUS OSTIA SOCIETA' SPORTIVA DILETTANTISTICA A r.l.",
@@ -837,7 +837,7 @@
         "Sede": "VIA QUINQUEREMI, 100 - Roma (RM)",
         "Base Vasca": "25",
         "Tempi Limite": "SI",
-        "Inizio/Chiusura iscrizioni": "02/11 - 04/12 20:00"
+        "Inizio/Chiusura iscrizioni": "02/11 - 04/12 22:00"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMTE5LnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
