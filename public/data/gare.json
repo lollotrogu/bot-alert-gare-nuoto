@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-05T07:11:16.480Z",
+  "updatedAt": "2026-12-05T20:14:58.300Z",
   "sector": "master",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html",
-  "count": 48,
+  "count": 49,
   "detailErrors": 0,
   "events": [
     {
@@ -1114,6 +1114,36 @@
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150147:evento.html",
       "firstSeen": "2026-11-25T13:42:34.440Z"
+    },
+    {
+      "id": "150171",
+      "title": "1° Trofeo New Year Swim",
+      "dateStart": "2027-01-10",
+      "dateEnd": "2027-01-10",
+      "citta": "Modugno",
+      "provincia": "BA",
+      "comitato": "puglia",
+      "vasca": "Vasca da 25m",
+      "tipo": "Extrafederale",
+      "categorie": "",
+      "organizzazione": "SPORT E20 SSD ARL",
+      "impianto": "PISCINA COMUNALE DI MODUGNO",
+      "indirizzo": "VIA MARESCIALLO GIUSEPPE DE CRISTO, 4 - Modugno (BA)",
+      "iscrizioni": "06/12 - 03/01 23:45",
+      "tempiLimite": "SI",
+      "info": {
+        "Organizzazione": "SPORT E20 SSD ARL",
+        "Impianto": "PISCINA COMUNALE DI MODUGNO",
+        "Sede": "VIA MARESCIALLO GIUSEPPE DE CRISTO, 4 - Modugno (BA)",
+        "Base Vasca": "25",
+        "Tempi Limite": "SI",
+        "Inizio/Chiusura iscrizioni": "06/12 - 03/01 23:45"
+      },
+      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMTcxLnBkZg==",
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150171:1°-trofeo-new-year-swim.html",
+      "firstSeen": "2026-12-05T20:14:58.300Z"
     },
     {
       "id": "150149",
