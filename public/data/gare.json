@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-06T06:58:12.609Z",
+  "updatedAt": "2026-12-06T20:15:18.732Z",
   "sector": "master",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html",
-  "count": 49,
+  "count": 51,
   "detailErrors": 0,
   "events": [
     {
@@ -829,7 +829,7 @@
       "organizzazione": "FIN PLUS OSTIA SOCIETA' SPORTIVA DILETTANTISTICA A r.l.",
       "impianto": "CENTRO FEDERALE - OSTIA",
       "indirizzo": "VIA QUINQUEREMI, 100 - Roma (RM)",
-      "iscrizioni": "02/11 - 04/12 22:00",
+      "iscrizioni": "02/11 - 08/12 20:00",
       "tempiLimite": "SI",
       "info": {
         "Organizzazione": "FIN PLUS OSTIA SOCIETA' SPORTIVA DILETTANTISTICA A r.l.",
@@ -837,7 +837,7 @@
         "Sede": "VIA QUINQUEREMI, 100 - Roma (RM)",
         "Base Vasca": "25",
         "Tempi Limite": "SI",
-        "Inizio/Chiusura iscrizioni": "02/11 - 04/12 22:00"
+        "Inizio/Chiusura iscrizioni": "02/11 - 08/12 20:00"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMTE5LnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
@@ -1206,6 +1206,36 @@
       "firstSeen": "2026-11-25T13:42:34.440Z"
     },
     {
+      "id": "150175",
+      "title": "1° Meeting del Conero & Memorial Sandro Calderigi",
+      "dateStart": "2027-01-17",
+      "dateEnd": "2027-01-17",
+      "citta": "Ancona",
+      "provincia": "AN",
+      "comitato": "marche",
+      "vasca": "Vasca da 25m",
+      "tipo": "Extrafederale",
+      "categorie": "",
+      "organizzazione": "A.S.D. VELA NUOTO ANCONA",
+      "impianto": "PISCINA PONTEROSSO",
+      "indirizzo": "VIA RUGGERI, SNC - Ancona (AN)",
+      "iscrizioni": "10/12 - 08/01 23:30",
+      "tempiLimite": "SI",
+      "info": {
+        "Organizzazione": "A.S.D. VELA NUOTO ANCONA",
+        "Impianto": "PISCINA PONTEROSSO",
+        "Sede": "VIA RUGGERI, SNC - Ancona (AN)",
+        "Base Vasca": "25",
+        "Tempi Limite": "SI",
+        "Inizio/Chiusura iscrizioni": "10/12 - 08/01 23:30"
+      },
+      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMTc1LnBkZg==",
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150175:1°-meeting-del-conero-memorial-sandro-calderigi.html",
+      "firstSeen": "2026-12-06T20:15:18.732Z"
+    },
+    {
       "id": "150174",
       "title": "30° Trofeo Forum Master Sprint - 2° Memorial Luca Tranzillo",
       "dateStart": "2027-01-17",
@@ -1354,6 +1384,36 @@
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150177:14°-trofeo-novara-è-master.html",
       "firstSeen": "2026-11-25T13:42:34.440Z"
+    },
+    {
+      "id": "150181",
+      "title": "2° Meeting Master Academy Amelia",
+      "dateStart": "2027-01-24",
+      "dateEnd": "2027-01-24",
+      "citta": "Amelia",
+      "provincia": "TR",
+      "comitato": "umbria",
+      "vasca": "Vasca da 25m",
+      "tipo": "Extrafederale",
+      "categorie": "",
+      "organizzazione": "NUOTO ACADEMY AMELIA S.S.D. A R.L.",
+      "impianto": "PISCINA COMUNALE AMELIA",
+      "indirizzo": "STRADA DELLE TORRI , snc - Amelia (TR)",
+      "iscrizioni": "21/12 - 17/01 15:45",
+      "tempiLimite": "SI",
+      "info": {
+        "Organizzazione": "NUOTO ACADEMY AMELIA S.S.D. A R.L.",
+        "Impianto": "PISCINA COMUNALE AMELIA",
+        "Sede": "STRADA DELLE TORRI , snc - Amelia (TR)",
+        "Base Vasca": "25",
+        "Tempi Limite": "SI",
+        "Inizio/Chiusura iscrizioni": "21/12 - 17/01 15:45"
+      },
+      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMTgxLnBkZg==",
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150181:2°-meeting-master-academy-amelia.html",
+      "firstSeen": "2026-12-06T20:15:18.732Z"
     },
     {
       "id": "150178",
