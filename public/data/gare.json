@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T03:39:03.222Z",
+  "updatedAt": "2026-12-09T20:28:03.020Z",
   "sector": "master",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html",
@@ -782,7 +782,7 @@
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMTEwLnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwMTEwLnBkZg==",
       "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150110:9º-trofeo-roma-nuoto-master.html",
       "firstSeen": "2026-11-25T13:42:34.440Z"
     },
@@ -811,7 +811,7 @@
       },
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwMTE1LnBkZg==",
       "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150115:4°-campionato-italiano-master-invernale.html",
       "firstSeen": "2026-11-25T13:42:34.440Z"
     },
@@ -1009,7 +1009,7 @@
       "organizzazione": "NUOTATORI CIVITAVECCHIESI S.S.D. A R.L.",
       "impianto": "CENTRO FEDERALE - VALCO SAN PAOLO",
       "indirizzo": "VIA MARIO AGENO, 7 - Roma (RM)",
-      "iscrizioni": "11/11 - 08/12 23:30",
+      "iscrizioni": "11/11 - 15/12 23:30",
       "tempiLimite": "SI",
       "info": {
         "Organizzazione": "NUOTATORI CIVITAVECCHIESI S.S.D. A R.L.",
@@ -1017,7 +1017,7 @@
         "Sede": "VIA MARIO AGENO, 7 - Roma (RM)",
         "Base Vasca": "25",
         "Tempi Limite": "SI",
-        "Inizio/Chiusura iscrizioni": "11/11 - 08/12 23:30"
+        "Inizio/Chiusura iscrizioni": "11/11 - 15/12 23:30"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMTIzLnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
