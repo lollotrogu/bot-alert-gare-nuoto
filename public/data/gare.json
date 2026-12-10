@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-09T20:28:03.020Z",
+  "updatedAt": "2026-12-10T14:02:53.444Z",
   "sector": "master",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html",
-  "count": 52,
+  "count": 53,
   "detailErrors": 0,
   "events": [
     {
@@ -362,7 +362,7 @@
       },
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwMDk5LnBkZg==",
       "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150099:16°-trofeo-master-aquarius-fuori-circuito.html",
       "firstSeen": "2026-11-25T13:42:34.440Z"
     },
@@ -572,7 +572,7 @@
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNjQ1LnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwNjQ1LnBkZg==",
       "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150645:campionato-indoor.html",
       "firstSeen": "2026-11-25T13:42:34.440Z"
     },
@@ -1564,6 +1564,36 @@
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150279:campionato-regionale-master-liguria.html",
       "firstSeen": "2026-11-25T13:42:34.440Z"
+    },
+    {
+      "id": "150303",
+      "title": "XXIII Trofeo Immota Manet",
+      "dateStart": "2027-03-07",
+      "dateEnd": "2027-03-07",
+      "citta": "L'Aquila",
+      "provincia": "AQ",
+      "comitato": "abruzzo",
+      "vasca": "Vasca da 25m",
+      "tipo": "Extrafederale",
+      "categorie": "",
+      "organizzazione": "AS.SPORT.DIL.CLUB L'AQUILA NUOTO",
+      "impianto": "PISCINA COMUNALE ONDINA VALLA",
+      "indirizzo": "VIALE OVIDIO, 3 - L'Aquila (AQ)",
+      "iscrizioni": "27/01 - 28/02 12:00",
+      "tempiLimite": "NO",
+      "info": {
+        "Organizzazione": "AS.SPORT.DIL.CLUB L'AQUILA NUOTO",
+        "Impianto": "PISCINA COMUNALE ONDINA VALLA",
+        "Sede": "VIALE OVIDIO, 3 - L'Aquila (AQ)",
+        "Base Vasca": "25",
+        "Tempi Limite": "NO",
+        "Inizio/Chiusura iscrizioni": "27/01 - 28/02 12:00"
+      },
+      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMzAzLnBkZg==",
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150303:xxiii-trofeo-immota-manet.html",
+      "firstSeen": "2026-12-10T14:02:53.444Z"
     }
   ]
 }
