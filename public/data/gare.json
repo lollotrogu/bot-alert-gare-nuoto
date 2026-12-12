@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-11T09:04:56.662Z",
+  "updatedAt": "2026-12-12T05:40:21.391Z",
   "sector": "master",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html",
-  "count": 53,
+  "count": 54,
   "detailErrors": 0,
   "events": [
     {
@@ -1504,6 +1504,36 @@
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150278:campionato-regionale-master-lazio-2027.html",
       "firstSeen": "2026-11-25T13:42:34.440Z"
+    },
+    {
+      "id": "150280",
+      "title": "Campionato Regionale Master Lombardia",
+      "dateStart": "2027-02-06",
+      "dateEnd": "2027-02-14",
+      "citta": "Lodi",
+      "provincia": "LO",
+      "comitato": "lombardia",
+      "vasca": "Vasca da 25m",
+      "tipo": "Extrafederale",
+      "categorie": "",
+      "organizzazione": "COMITATO REGIONALE LOMBARDIA",
+      "impianto": "FAUSTINA SPORTING CLUB",
+      "indirizzo": "VIA PIERMARINI, 1 - Lodi (LO)",
+      "iscrizioni": "07/01 - 24/01 23:45",
+      "tempiLimite": "SI",
+      "info": {
+        "Organizzazione": "COMITATO REGIONALE LOMBARDIA",
+        "Impianto": "FAUSTINA SPORTING CLUB",
+        "Sede": "VIA PIERMARINI, 1 - Lodi (LO)",
+        "Base Vasca": "25",
+        "Tempi Limite": "SI",
+        "Inizio/Chiusura iscrizioni": "07/01 - 24/01 23:45"
+      },
+      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMjgwLnBkZg==",
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150280:campionato-regionale-master-lombardia.html",
+      "firstSeen": "2026-12-12T05:40:21.391Z"
     },
     {
       "id": "150271",

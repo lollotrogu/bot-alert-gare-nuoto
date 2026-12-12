@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T09:05:10.492Z",
+  "updatedAt": "2026-12-12T05:40:33.787Z",
   "sector": "agonisti",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html",
@@ -8880,6 +8880,39 @@
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
     {
+      "id": "150672",
+      "title": "2° Coppa Carnevale",
+      "dateStart": "2027-01-16",
+      "dateEnd": "2027-01-17",
+      "citta": "Livorno",
+      "provincia": "LI",
+      "comitato": "toscana",
+      "vasca": "Vasca da 25m",
+      "tipo": "Extrafederale",
+      "categorie": "Assoluti",
+      "organizzazione": "ASSOCIAZIONE NUOTO VIAREGGIO ASD",
+      "impianto": "PISCINA COMUNALE LA BASTIA",
+      "indirizzo": "VIA M. MASTACCHI, 188 - Livorno (LI)",
+      "iscrizioni": "23/11 - 11/01",
+      "tempiLimite": "NO",
+      "info": {
+        "Competizione": "Extrafederale",
+        "Comitato": "COMITATO REGIONALE TOSCANA",
+        "Organizzazione": "ASSOCIAZIONE NUOTO VIAREGGIO ASD",
+        "Impianto": "PISCINA COMUNALE LA BASTIA",
+        "Sede": "VIA M. MASTACCHI, 188 - Livorno (LI)",
+        "Base Vasca": "25m",
+        "Categorie Ammesse": "Assoluti",
+        "Inizio/Chiusura iscrizioni": "23/11 - 11/01",
+        "Tempi Limite": "NO"
+      },
+      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNjcyLnBkZg==",
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150672:2°-coppa-carnevale.html",
+      "firstSeen": "2026-11-25T20:41:47.474Z"
+    },
+    {
       "id": "150634",
       "title": "2ª Prova Regionale Invernale di Categoria vc Lazio",
       "dateStart": "2027-01-16",
@@ -9022,7 +9055,7 @@
       "organizzazione": "SOGISPORT S.S.D.R.L",
       "impianto": "SOGISPORT WET LIFE",
       "indirizzo": "VIA GAGGIO, 1 - Nibionno (LC)",
-      "iscrizioni": "11/12 - 11/12",
+      "iscrizioni": "12/12 - 12/12",
       "tempiLimite": "SI",
       "info": {
         "Competizione": "Extrafederale",
@@ -9032,7 +9065,7 @@
         "Sede": "VIA GAGGIO, 1 - Nibionno (LC)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Esordienti A, Esordienti B, Assoluti",
-        "Inizio/Chiusura iscrizioni": "11/12 - 11/12",
+        "Inizio/Chiusura iscrizioni": "12/12 - 12/12",
         "Tempi Limite": "SI"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwODY0LnBkZg==",
@@ -9119,7 +9152,7 @@
       "organizzazione": "A.S.D. NUOTO VALDINIEVOLE",
       "impianto": "PISCINE INTERCOMUNALI LARCIANO - LAMPORECCHIO",
       "indirizzo": "VIA GUGLIELMO MARCONI, 878 - Larciano (PT)",
-      "iscrizioni": "26/10 - 09/12",
+      "iscrizioni": "26/10 - 11/12",
       "tempiLimite": "NO",
       "info": {
         "Competizione": "Extrafederale",
@@ -9129,7 +9162,7 @@
         "Sede": "VIA GUGLIELMO MARCONI, 878 - Larciano (PT)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Assoluti",
-        "Inizio/Chiusura iscrizioni": "26/10 - 09/12",
+        "Inizio/Chiusura iscrizioni": "26/10 - 11/12",
         "Tempi Limite": "NO"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMzg0LnBkZg==",
@@ -9784,39 +9817,6 @@
       "iscrizioniUrl": "http://portale.federnuoto.it/",
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/148831:15°-trofeo-di-nuoto-sis-roma-2027-edizione-invernale.html",
-      "firstSeen": "2026-11-25T20:41:47.474Z"
-    },
-    {
-      "id": "150672",
-      "title": "2° Coppa Carnevale",
-      "dateStart": "2027-01-30",
-      "dateEnd": "2027-01-31",
-      "citta": "Livorno",
-      "provincia": "LI",
-      "comitato": "toscana",
-      "vasca": "Vasca da 25m",
-      "tipo": "Extrafederale",
-      "categorie": "Assoluti",
-      "organizzazione": "ASSOCIAZIONE NUOTO VIAREGGIO ASD",
-      "impianto": "PISCINA COMUNALE LA BASTIA",
-      "indirizzo": "VIA M. MASTACCHI, 188 - Livorno (LI)",
-      "iscrizioni": "23/11 - 17/01",
-      "tempiLimite": "NO",
-      "info": {
-        "Competizione": "Extrafederale",
-        "Comitato": "COMITATO REGIONALE TOSCANA",
-        "Organizzazione": "ASSOCIAZIONE NUOTO VIAREGGIO ASD",
-        "Impianto": "PISCINA COMUNALE LA BASTIA",
-        "Sede": "VIA M. MASTACCHI, 188 - Livorno (LI)",
-        "Base Vasca": "25m",
-        "Categorie Ammesse": "Assoluti",
-        "Inizio/Chiusura iscrizioni": "23/11 - 17/01",
-        "Tempi Limite": "NO"
-      },
-      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNjcyLnBkZg==",
-      "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
-      "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150672:2°-coppa-carnevale.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
     {
@@ -11170,7 +11170,7 @@
       "organizzazione": "SOCIETA' SPORTIVA DILETTANTISTICA RARI NANTES TRIESTE",
       "impianto": "PISCINA OLIMPIONICA Bella Italia EFA Village",
       "indirizzo": "VIALE CENTRALE, 29 - Lignano Sabbiadoro (UD)",
-      "iscrizioni": "10/12 - 10/12",
+      "iscrizioni": "11/12 - 11/12",
       "tempiLimite": "NO",
       "info": {
         "Competizione": "Extrafederale",
@@ -11180,7 +11180,7 @@
         "Sede": "VIALE CENTRALE, 29 - Lignano Sabbiadoro (UD)",
         "Base Vasca": "50m",
         "Categorie Ammesse": "Assoluti",
-        "Inizio/Chiusura iscrizioni": "10/12 - 10/12",
+        "Inizio/Chiusura iscrizioni": "11/12 - 11/12",
         "Tempi Limite": "NO"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMzU2LnBkZg==",
