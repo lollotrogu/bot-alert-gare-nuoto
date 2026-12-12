@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-12T05:40:21.391Z",
+  "updatedAt": "2026-12-12T21:55:29.889Z",
   "sector": "master",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html",
-  "count": 54,
+  "count": 55,
   "detailErrors": 0,
   "events": [
     {
@@ -1504,6 +1504,36 @@
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150278:campionato-regionale-master-lazio-2027.html",
       "firstSeen": "2026-11-25T13:42:34.440Z"
+    },
+    {
+      "id": "150289",
+      "title": "Campionato Regionale Master Veneto 2027",
+      "dateStart": "2027-02-05",
+      "dateEnd": "2027-02-07",
+      "citta": "Lignano Sabbiadoro",
+      "provincia": "UD",
+      "comitato": "friuli-venezia-giulia",
+      "vasca": "Vasca da 50m",
+      "tipo": "Extrafederale",
+      "categorie": "",
+      "organizzazione": "COMITATO REGIONALE VENETO",
+      "impianto": "PISCINA OLIMPIONICA Bella Italia EFA Village",
+      "indirizzo": "VIALE CENTRALE, 29 - Lignano Sabbiadoro (UD)",
+      "iscrizioni": "16/01 - 30/01 13:00",
+      "tempiLimite": "NO",
+      "info": {
+        "Organizzazione": "COMITATO REGIONALE VENETO",
+        "Impianto": "PISCINA OLIMPIONICA Bella Italia EFA Village",
+        "Sede": "VIALE CENTRALE, 29 - Lignano Sabbiadoro (UD)",
+        "Base Vasca": "50",
+        "Tempi Limite": "NO",
+        "Inizio/Chiusura iscrizioni": "16/01 - 30/01 13:00"
+      },
+      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMjg5LnBkZg==",
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150289:campionato-regionale-master-veneto-2027.html",
+      "firstSeen": "2026-12-12T21:55:29.889Z"
     },
     {
       "id": "150280",
