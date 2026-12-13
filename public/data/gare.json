@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-12T21:55:29.889Z",
+  "updatedAt": "2026-12-13T12:56:20.652Z",
   "sector": "master",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html",
-  "count": 55,
+  "count": 56,
   "detailErrors": 0,
   "events": [
     {
@@ -1654,6 +1654,36 @@
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150303:xxiii-trofeo-immota-manet.html",
       "firstSeen": "2026-12-10T14:02:53.444Z"
+    },
+    {
+      "id": "150306",
+      "title": "3° Trofeo Master Team Insubrika",
+      "dateStart": "2027-03-14",
+      "dateEnd": "2027-03-14",
+      "citta": "Sesto Calende",
+      "provincia": "VA",
+      "comitato": "lombardia",
+      "vasca": "Vasca da 25m",
+      "tipo": "Extrafederale",
+      "categorie": "",
+      "organizzazione": "TEAM INSUBRIKA A.S.D.",
+      "impianto": "CENTRO SPORTIVO POLIFUNZIONALE WAVE",
+      "indirizzo": "VIA DELLO SPORT, 1 - Sesto Calende (VA)",
+      "iscrizioni": "15/02 - 07/03 23:00",
+      "tempiLimite": "SI",
+      "info": {
+        "Organizzazione": "TEAM INSUBRIKA A.S.D.",
+        "Impianto": "CENTRO SPORTIVO POLIFUNZIONALE WAVE",
+        "Sede": "VIA DELLO SPORT, 1 - Sesto Calende (VA)",
+        "Base Vasca": "25",
+        "Tempi Limite": "SI",
+        "Inizio/Chiusura iscrizioni": "15/02 - 07/03 23:00"
+      },
+      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMzA2LnBkZg==",
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150306:3°-trofeo-master-team-insubrika.html",
+      "firstSeen": "2026-12-13T12:56:20.652Z"
     }
   ]
 }
