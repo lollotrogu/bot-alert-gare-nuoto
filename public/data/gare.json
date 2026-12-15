@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-14T12:21:35.754Z",
+  "updatedAt": "2026-12-15T13:48:24.501Z",
   "sector": "master",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html",
-  "count": 56,
+  "count": 58,
   "detailErrors": 0,
   "events": [
     {
@@ -901,7 +901,7 @@
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMTIwLnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwMTIwLnBkZg==",
       "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150120:2°-trofeo-master-città-di-rovigo.html",
       "firstSeen": "2026-11-25T13:42:34.440Z"
     },
@@ -1566,6 +1566,36 @@
       "firstSeen": "2026-12-12T05:40:21.391Z"
     },
     {
+      "id": "150281",
+      "title": "Campionato Regionale Master Marche",
+      "dateStart": "2027-02-06",
+      "dateEnd": "2027-02-07",
+      "citta": "Fabriano",
+      "provincia": "AN",
+      "comitato": "marche",
+      "vasca": "Vasca da 25m",
+      "tipo": "Extrafederale",
+      "categorie": "",
+      "organizzazione": "COMITATO REGIONALE MARCHE",
+      "impianto": "PISCINA COMUNALE FABRIANO",
+      "indirizzo": "VIA BENIAMINO GIGLI, 6 - Fabriano (AN)",
+      "iscrizioni": "01/01 - 25/01 23:45",
+      "tempiLimite": "SI",
+      "info": {
+        "Organizzazione": "COMITATO REGIONALE MARCHE",
+        "Impianto": "PISCINA COMUNALE FABRIANO",
+        "Sede": "VIA BENIAMINO GIGLI, 6 - Fabriano (AN)",
+        "Base Vasca": "25",
+        "Tempi Limite": "SI",
+        "Inizio/Chiusura iscrizioni": "01/01 - 25/01 23:45"
+      },
+      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMjgxLnBkZg==",
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150281:campionato-regionale-master-marche.html",
+      "firstSeen": "2026-12-15T13:48:24.501Z"
+    },
+    {
       "id": "150271",
       "title": "Campionato Regionale Master Abruzzo",
       "dateStart": "2027-02-07",
@@ -1624,6 +1654,36 @@
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150279:campionato-regionale-master-liguria.html",
       "firstSeen": "2026-11-25T13:42:34.440Z"
+    },
+    {
+      "id": "150150",
+      "title": "28° Trofeo Master DDS",
+      "dateStart": "2027-02-28",
+      "dateEnd": "2027-02-28",
+      "citta": "Lodi",
+      "provincia": "LO",
+      "comitato": "lombardia",
+      "vasca": "Vasca da 25m",
+      "tipo": "Extrafederale",
+      "categorie": "",
+      "organizzazione": "DDS S.S.D.L. - DIMENSIONE DELLO SPORT",
+      "impianto": "FAUSTINA SPORTING CLUB",
+      "indirizzo": "VIA PIERMARINI, 1 - Lodi (LO)",
+      "iscrizioni": "28/01 - 22/02 23:45",
+      "tempiLimite": "SI",
+      "info": {
+        "Organizzazione": "DDS S.S.D.L. - DIMENSIONE DELLO SPORT",
+        "Impianto": "FAUSTINA SPORTING CLUB",
+        "Sede": "VIA PIERMARINI, 1 - Lodi (LO)",
+        "Base Vasca": "25",
+        "Tempi Limite": "SI",
+        "Inizio/Chiusura iscrizioni": "28/01 - 22/02 23:45"
+      },
+      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMTUwLnBkZg==",
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150150:28°-trofeo-master-dds.html",
+      "firstSeen": "2026-12-15T13:48:24.501Z"
     },
     {
       "id": "150303",
