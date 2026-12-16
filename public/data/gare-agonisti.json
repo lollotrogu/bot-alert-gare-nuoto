@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:27:04.942Z",
+  "updatedAt": "2026-12-16T20:57:06.241Z",
   "sector": "agonisti",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html",
@@ -6949,7 +6949,7 @@
       "organizzazione": "FERMO NUOTO E PALLANUOTO A.S.D.",
       "impianto": "PISCINA COMUNALE FERMO",
       "indirizzo": "LARGO G.TEODORI, SNC - Fermo (FM)",
-      "iscrizioni": "22/11 - 13/12",
+      "iscrizioni": "22/11 - 17/12",
       "tempiLimite": "SI",
       "info": {
         "Competizione": "Extrafederale",
@@ -6959,7 +6959,7 @@
         "Sede": "LARGO G.TEODORI, SNC - Fermo (FM)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Juniores, Ragazzi, Assoluti",
-        "Inizio/Chiusura iscrizioni": "22/11 - 13/12",
+        "Inizio/Chiusura iscrizioni": "22/11 - 17/12",
         "Tempi Limite": "SI"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNzc3LnBkZg==",
@@ -7015,7 +7015,7 @@
       "organizzazione": "SPORTING LODI SSDaRL",
       "impianto": "FAUSTINA SPORTING CLUB",
       "indirizzo": "VIA PIERMARINI, 1 - Lodi (LO)",
-      "iscrizioni": "04/11 - 07/12",
+      "iscrizioni": "04/11 - 19/12",
       "tempiLimite": "SI",
       "info": {
         "Competizione": "Extrafederale",
@@ -7025,7 +7025,7 @@
         "Sede": "VIA PIERMARINI, 1 - Lodi (LO)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Esordienti A, Assoluti",
-        "Inizio/Chiusura iscrizioni": "04/11 - 07/12",
+        "Inizio/Chiusura iscrizioni": "04/11 - 19/12",
         "Tempi Limite": "SI"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMzk4LnBkZg==",
@@ -8501,7 +8501,7 @@
       "organizzazione": "FIN PLUS SOCIETA' SPORTIVA DILETTANTISTICA A r.l.",
       "impianto": "CENTRO FEDERALE - PIETRALATA",
       "indirizzo": "VIA ACHILLE DE ZIGNO, SNC - Roma (RM)",
-      "iscrizioni": "15/12 - 15/12",
+      "iscrizioni": "16/12 - 16/12",
       "tempiLimite": "NO",
       "info": {
         "Competizione": "Extrafederale",
@@ -8511,7 +8511,7 @@
         "Sede": "VIA ACHILLE DE ZIGNO, SNC - Roma (RM)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Esordienti A, Esordienti B",
-        "Inizio/Chiusura iscrizioni": "15/12 - 15/12",
+        "Inizio/Chiusura iscrizioni": "16/12 - 16/12",
         "Tempi Limite": "NO"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNjY0LnBkZg==",
@@ -8729,7 +8729,7 @@
       "organizzazione": "NUOTO CLUB MILANO ASD",
       "impianto": "AcquaHub Pia Grande Monza",
       "indirizzo": "VIA MURRI, 37 - Monza (MB)",
-      "iscrizioni": "09/12 - 09/12",
+      "iscrizioni": "16/12 - 16/12",
       "tempiLimite": "SI",
       "info": {
         "Competizione": "Extrafederale",
@@ -8739,7 +8739,7 @@
         "Sede": "VIA MURRI, 37 - Monza (MB)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Esordienti A, Esordienti B",
-        "Inizio/Chiusura iscrizioni": "09/12 - 09/12",
+        "Inizio/Chiusura iscrizioni": "16/12 - 16/12",
         "Tempi Limite": "SI"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNzM1LnBkZg==",
@@ -10078,7 +10078,7 @@
     },
     {
       "id": "150339",
-      "title": "24° TROFEO CITTA' DEL PALIO - SOLO PRENOTATI",
+      "title": "24° TROFEO CITTA' DEL PALIO - CHIUSO",
       "dateStart": "2027-01-30",
       "dateEnd": "2027-01-31",
       "citta": "Siena",
@@ -10106,7 +10106,7 @@
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMzM5LnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
       "risultatiUrl": null,
-      "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150339:24°-trofeo-citta-del-palio-solo-prenotati.html",
+      "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150339:24°-trofeo-citta-del-palio-chiuso.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
     {
