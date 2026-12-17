@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-17T05:28:44.851Z",
+  "updatedAt": "2026-12-17T12:45:47.626Z",
   "sector": "agonisti",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html",
-  "count": 379,
+  "count": 380,
   "detailErrors": 0,
   "events": [
     {
@@ -5067,7 +5067,7 @@
       },
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwNjgzLnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150683:crcvc-1-prova-conc-a-bo.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -5099,7 +5099,7 @@
       },
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwNjg1LnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150685:crcvc-1-prova-conc-c-fc-ra-rn.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -5131,7 +5131,7 @@
       },
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwNjg2LnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150686:crcvc-1-prova-conc-d-pr-re.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -5483,7 +5483,7 @@
       },
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwNjg0LnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150684:crcvc-1-prova-conc-b-mo-fe.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -8205,7 +8205,7 @@
       "organizzazione": "COMITATO REGIONALE LIGURIA",
       "impianto": "PISCINA COMUNALE ALBENGA",
       "indirizzo": "VIA AMALFI, 1 - Albenga (SV)",
-      "iscrizioni": "19/11 - 17/12",
+      "iscrizioni": "19/11 - 21/12",
       "tempiLimite": "NO",
       "info": {
         "Competizione": "Federale",
@@ -8214,7 +8214,7 @@
         "Sede": "VIA AMALFI, 1 - Albenga (SV)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Assoluti",
-        "Inizio/Chiusura iscrizioni": "19/11 - 17/12",
+        "Inizio/Chiusura iscrizioni": "19/11 - 21/12",
         "Tempi Limite": "NO"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNzg0LnBkZg==",
@@ -8501,7 +8501,7 @@
       "organizzazione": "FIN PLUS SOCIETA' SPORTIVA DILETTANTISTICA A r.l.",
       "impianto": "CENTRO FEDERALE - PIETRALATA",
       "indirizzo": "VIA ACHILLE DE ZIGNO, SNC - Roma (RM)",
-      "iscrizioni": "16/12 - 16/12",
+      "iscrizioni": "17/12 - 17/12",
       "tempiLimite": "NO",
       "info": {
         "Competizione": "Extrafederale",
@@ -8511,7 +8511,7 @@
         "Sede": "VIA ACHILLE DE ZIGNO, SNC - Roma (RM)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Esordienti A, Esordienti B",
-        "Inizio/Chiusura iscrizioni": "16/12 - 16/12",
+        "Inizio/Chiusura iscrizioni": "17/12 - 17/12",
         "Tempi Limite": "NO"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNjY0LnBkZg==",
@@ -8632,7 +8632,7 @@
       "organizzazione": "SPORT & FITNESS S.R.L. S.S.D.",
       "impianto": "PISCINA COMUNALE LAMARMORA",
       "indirizzo": "VIA RODI, 20 - Brescia (BS)",
-      "iscrizioni": "09/11 - 28/12",
+      "iscrizioni": "09/11 - 17/12",
       "tempiLimite": "NO",
       "info": {
         "Competizione": "Extrafederale",
@@ -8642,7 +8642,7 @@
         "Sede": "VIA RODI, 20 - Brescia (BS)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Esordienti A, Esordienti B, Assoluti",
-        "Inizio/Chiusura iscrizioni": "09/11 - 28/12",
+        "Inizio/Chiusura iscrizioni": "09/11 - 17/12",
         "Tempi Limite": "NO"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNDU3LnBkZg==",
@@ -9281,7 +9281,7 @@
       "organizzazione": "A.S.D. FANUM FORTUNAE NUOTO FANO",
       "impianto": "STADIO DEL NUOTO DI FANO",
       "indirizzo": "VIA INGUALCHIERA, 1 - Fano (PU)",
-      "iscrizioni": "21/12 - 08/01",
+      "iscrizioni": "17/12 - 17/12",
       "tempiLimite": "SI",
       "info": {
         "Competizione": "Extrafederale",
@@ -9291,7 +9291,7 @@
         "Sede": "VIA INGUALCHIERA, 1 - Fano (PU)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Esordienti A, Esordienti B",
-        "Inizio/Chiusura iscrizioni": "21/12 - 08/01",
+        "Inizio/Chiusura iscrizioni": "17/12 - 17/12",
         "Tempi Limite": "SI"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwODQ0LnBkZg==",
@@ -9750,6 +9750,38 @@
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150920:ii-fase-iii-e-iv-giornata-qualif-cam-reg-cat-inv-26-27-conc-napoli.html",
       "firstSeen": "2026-12-15T13:48:39.443Z"
+    },
+    {
+      "id": "150910",
+      "title": "IV Prova Esordienti AB Genova",
+      "dateStart": "2027-01-23",
+      "dateEnd": "2027-01-24",
+      "citta": "Genova",
+      "provincia": "GE",
+      "comitato": "liguria",
+      "vasca": "Vasca da 25m",
+      "tipo": "Federale",
+      "categorie": "Esordienti A, Esordienti B",
+      "organizzazione": "COMITATO REGIONALE LIGURIA",
+      "impianto": "POLO NATATORIO MY SPORT VILLAGE - SCIORBA",
+      "indirizzo": "VIA ADAMOLI, 57 - Genova (GE)",
+      "iscrizioni": "19/12 - 19/01",
+      "tempiLimite": "SI",
+      "info": {
+        "Competizione": "Federale",
+        "Organizzazione": "COMITATO REGIONALE LIGURIA",
+        "Impianto": "POLO NATATORIO MY SPORT VILLAGE - SCIORBA",
+        "Sede": "VIA ADAMOLI, 57 - Genova (GE)",
+        "Base Vasca": "25m",
+        "Categorie Ammesse": "Esordienti A, Esordienti B",
+        "Inizio/Chiusura iscrizioni": "19/12 - 19/01",
+        "Tempi Limite": "SI"
+      },
+      "locandinaUrl": null,
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150910:iv-prova-esordienti-ab-genova.html",
+      "firstSeen": "2026-12-17T12:45:47.626Z"
     },
     {
       "id": "150909",
