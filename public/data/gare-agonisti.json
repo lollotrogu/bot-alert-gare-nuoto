@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-18T04:54:06.594Z",
+  "updatedAt": "2026-12-18T12:24:00.062Z",
   "sector": "agonisti",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html",
-  "count": 380,
+  "count": 383,
   "detailErrors": 0,
   "events": [
     {
@@ -6673,7 +6673,7 @@
       },
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwODI3LnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150827:christmas-swimming-es-b.html",
       "firstSeen": "2026-12-03T06:51:12.381Z"
     },
@@ -9281,7 +9281,7 @@
       "organizzazione": "A.S.D. FANUM FORTUNAE NUOTO FANO",
       "impianto": "STADIO DEL NUOTO DI FANO",
       "indirizzo": "VIA INGUALCHIERA, 1 - Fano (PU)",
-      "iscrizioni": "17/12 - 17/12",
+      "iscrizioni": "18/12 - 18/12",
       "tempiLimite": "SI",
       "info": {
         "Competizione": "Extrafederale",
@@ -9291,7 +9291,7 @@
         "Sede": "VIA INGUALCHIERA, 1 - Fano (PU)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Esordienti A, Esordienti B",
-        "Inizio/Chiusura iscrizioni": "17/12 - 17/12",
+        "Inizio/Chiusura iscrizioni": "18/12 - 18/12",
         "Tempi Limite": "SI"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwODQ0LnBkZg==",
@@ -9524,6 +9524,38 @@
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150911:ii-fase-ii-giornata-qual-camp-reg-cat-inv-26-27-conc-caserta-benevento-avellino-salerno.html",
       "firstSeen": "2026-12-15T13:48:39.443Z"
+    },
+    {
+      "id": "151043",
+      "title": "Meeting delle Città - 2^ giornata",
+      "dateStart": "2027-01-17",
+      "dateEnd": "2027-01-17",
+      "citta": "Rovereto",
+      "provincia": "TN",
+      "comitato": "trentino-alto-adige",
+      "vasca": "Vasca da 25m",
+      "tipo": "Federale",
+      "categorie": "Esordienti A, Esordienti B",
+      "organizzazione": "COMITATO PROVINCIALE DI TRENTO",
+      "impianto": "CENTRO NATATORIO ROVERETO",
+      "indirizzo": "VIA DOMENICO UDINE, 18 - Rovereto (TN)",
+      "iscrizioni": "21/12 - 12/01",
+      "tempiLimite": "SI",
+      "info": {
+        "Competizione": "Federale",
+        "Organizzazione": "COMITATO PROVINCIALE DI TRENTO",
+        "Impianto": "CENTRO NATATORIO ROVERETO",
+        "Sede": "VIA DOMENICO UDINE, 18 - Rovereto (TN)",
+        "Base Vasca": "25m",
+        "Categorie Ammesse": "Esordienti A, Esordienti B",
+        "Inizio/Chiusura iscrizioni": "21/12 - 12/01",
+        "Tempi Limite": "SI"
+      },
+      "locandinaUrl": null,
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/151043:evento.html",
+      "firstSeen": "2026-12-18T12:24:00.062Z"
     },
     {
       "id": "150622",
@@ -10894,6 +10926,38 @@
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
     {
+      "id": "151044",
+      "title": "Meeting delle città - 3^ giornata",
+      "dateStart": "2027-02-14",
+      "dateEnd": "2027-02-14",
+      "citta": "Trento",
+      "provincia": "TN",
+      "comitato": "trentino-alto-adige",
+      "vasca": "Vasca da 25m",
+      "tipo": "Federale",
+      "categorie": "Esordienti A, Esordienti B",
+      "organizzazione": "COMITATO PROVINCIALE DI TRENTO",
+      "impianto": "PISCINA C.S. ITO DEL FAVERO-MADONNA BIANCA TRENTO",
+      "indirizzo": "VIA BETTINI, 7 - Trento (TN)",
+      "iscrizioni": "25/01 - 09/02",
+      "tempiLimite": "SI",
+      "info": {
+        "Competizione": "Federale",
+        "Organizzazione": "COMITATO PROVINCIALE DI TRENTO",
+        "Impianto": "PISCINA C.S. ITO DEL FAVERO-MADONNA BIANCA TRENTO",
+        "Sede": "VIA BETTINI, 7 - Trento (TN)",
+        "Base Vasca": "25m",
+        "Categorie Ammesse": "Esordienti A, Esordienti B",
+        "Inizio/Chiusura iscrizioni": "25/01 - 09/02",
+        "Tempi Limite": "SI"
+      },
+      "locandinaUrl": null,
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/151044:evento.html",
+      "firstSeen": "2026-12-18T12:24:00.062Z"
+    },
+    {
       "id": "150876",
       "title": "23° Meeting del Titano",
       "dateStart": "2027-02-20",
@@ -11284,6 +11348,38 @@
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150230:xx-trofeo-interregionale-europa.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
+    },
+    {
+      "id": "151046",
+      "title": "Campionato Provinciale Primav.le Es A e Camp. a squadre Es B",
+      "dateStart": "2027-03-13",
+      "dateEnd": "2027-03-14",
+      "citta": "Borgo Valsugana",
+      "provincia": "TN",
+      "comitato": "trentino-alto-adige",
+      "vasca": "Vasca da 25m",
+      "tipo": "Federale",
+      "categorie": "Esordienti A, Esordienti B",
+      "organizzazione": "COMITATO PROVINCIALE DI TRENTO",
+      "impianto": "PISCINA DI BORGO VALSUGANA",
+      "indirizzo": "VIA GOZZER, 52 - Borgo Valsugana (TN)",
+      "iscrizioni": "22/02 - 09/03",
+      "tempiLimite": "SI",
+      "info": {
+        "Competizione": "Federale",
+        "Organizzazione": "COMITATO PROVINCIALE DI TRENTO",
+        "Impianto": "PISCINA DI BORGO VALSUGANA",
+        "Sede": "VIA GOZZER, 52 - Borgo Valsugana (TN)",
+        "Base Vasca": "25m",
+        "Categorie Ammesse": "Esordienti A, Esordienti B",
+        "Inizio/Chiusura iscrizioni": "22/02 - 09/03",
+        "Tempi Limite": "SI"
+      },
+      "locandinaUrl": null,
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/151046:campionato-provinciale-primav-le-es-a-e-camp-a-squadre-es-b.html",
+      "firstSeen": "2026-12-18T12:24:00.062Z"
     },
     {
       "id": "150405",
