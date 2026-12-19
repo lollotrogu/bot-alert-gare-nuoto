@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-19T11:46:51.963Z",
+  "updatedAt": "2026-12-19T16:51:28.387Z",
   "sector": "master",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html",
-  "count": 58,
+  "count": 59,
   "detailErrors": 0,
   "events": [
     {
@@ -1654,6 +1654,36 @@
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150279:campionato-regionale-master-liguria.html",
       "firstSeen": "2026-11-25T13:42:34.440Z"
+    },
+    {
+      "id": "150288",
+      "title": "Campionato Regionale Master Umbria",
+      "dateStart": "2027-02-21",
+      "dateEnd": "2027-02-21",
+      "citta": "Umbertide",
+      "provincia": "PG",
+      "comitato": "umbria",
+      "vasca": "Vasca da 25m",
+      "tipo": "Extrafederale",
+      "categorie": "",
+      "organizzazione": "COMITATO REGIONALE UMBRIA",
+      "impianto": "PISCINA COMUNALE UMBERTIDE",
+      "indirizzo": "VIA MORANDI, SNC - Umbertide (PG)",
+      "iscrizioni": "11/01 - 08/02 09:00",
+      "tempiLimite": "SI",
+      "info": {
+        "Organizzazione": "COMITATO REGIONALE UMBRIA",
+        "Impianto": "PISCINA COMUNALE UMBERTIDE",
+        "Sede": "VIA MORANDI, SNC - Umbertide (PG)",
+        "Base Vasca": "25",
+        "Tempi Limite": "SI",
+        "Inizio/Chiusura iscrizioni": "11/01 - 08/02 09:00"
+      },
+      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMjg4LnBkZg==",
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150288:campionato-regionale-master-umbria.html",
+      "firstSeen": "2026-12-19T16:51:28.387Z"
     },
     {
       "id": "150150",
