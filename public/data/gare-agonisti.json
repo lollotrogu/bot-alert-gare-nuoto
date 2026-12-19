@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:52:35.536Z",
+  "updatedAt": "2026-12-19T21:06:22.007Z",
   "sector": "agonisti",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html",
@@ -7015,7 +7015,7 @@
       "organizzazione": "SPORTING LODI SSDaRL",
       "impianto": "FAUSTINA SPORTING CLUB",
       "indirizzo": "VIA PIERMARINI, 1 - Lodi (LO)",
-      "iscrizioni": "04/11 - 19/12",
+      "iscrizioni": "04/11 - 20/12",
       "tempiLimite": "SI",
       "info": {
         "Competizione": "Extrafederale",
@@ -7025,7 +7025,7 @@
         "Sede": "VIA PIERMARINI, 1 - Lodi (LO)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Esordienti A, Assoluti",
-        "Inizio/Chiusura iscrizioni": "04/11 - 19/12",
+        "Inizio/Chiusura iscrizioni": "04/11 - 20/12",
         "Tempi Limite": "SI"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMzk4LnBkZg==",
@@ -7352,7 +7352,7 @@
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMjE1LnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwMjE1LnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150215:xmas-cup-solo-società-autorizzate.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -8237,7 +8237,7 @@
       "organizzazione": "SPORT CLUB 12 S.S.D.R.L.",
       "impianto": "PISCINA DI ISPRA SPORT CLUB 12",
       "indirizzo": "VIA LEOPARDI, 232 - Ispra (VA)",
-      "iscrizioni": "17/12 - 19/12",
+      "iscrizioni": "17/12 - 20/12",
       "tempiLimite": "SI",
       "info": {
         "Competizione": "Extrafederale",
@@ -8247,7 +8247,7 @@
         "Sede": "VIA LEOPARDI, 232 - Ispra (VA)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Ragazzi, Assoluti",
-        "Inizio/Chiusura iscrizioni": "17/12 - 19/12",
+        "Inizio/Chiusura iscrizioni": "17/12 - 20/12",
         "Tempi Limite": "SI"
       },
       "locandinaUrl": null,

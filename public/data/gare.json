@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-19T16:51:28.387Z",
+  "updatedAt": "2026-12-19T21:06:03.226Z",
   "sector": "master",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html",
-  "count": 59,
+  "count": 60,
   "detailErrors": 0,
   "events": [
     {
@@ -1774,6 +1774,36 @@
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150306:3°-trofeo-master-team-insubrika.html",
       "firstSeen": "2026-12-13T12:56:20.652Z"
+    },
+    {
+      "id": "150308",
+      "title": "5° Memorial Bud Spencer",
+      "dateStart": "2027-03-14",
+      "dateEnd": "2027-03-14",
+      "citta": "Roma",
+      "provincia": "RM",
+      "comitato": "lazio",
+      "vasca": "Vasca da 25m",
+      "tipo": "Extrafederale",
+      "categorie": "",
+      "organizzazione": "A.S.D. EUROPA SPORTING ASSOCIATION",
+      "impianto": "CENTRO FEDERALE - OSTIA",
+      "indirizzo": "VIA QUINQUEREMI, 100 - Roma (RM)",
+      "iscrizioni": "08/02 - 08/03 20:00",
+      "tempiLimite": "SI",
+      "info": {
+        "Organizzazione": "A.S.D. EUROPA SPORTING ASSOCIATION",
+        "Impianto": "CENTRO FEDERALE - OSTIA",
+        "Sede": "VIA QUINQUEREMI, 100 - Roma (RM)",
+        "Base Vasca": "25",
+        "Tempi Limite": "SI",
+        "Inizio/Chiusura iscrizioni": "08/02 - 08/03 20:00"
+      },
+      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMzA4LnBkZg==",
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150308:5°-memorial-bud-spencer.html",
+      "firstSeen": "2026-12-19T21:06:03.226Z"
     }
   ]
 }
