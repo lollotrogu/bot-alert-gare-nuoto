@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-20T04:35:07.503Z",
+  "updatedAt": "2026-12-20T11:53:58.287Z",
   "sector": "master",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html",
-  "count": 60,
+  "count": 62,
   "detailErrors": 0,
   "events": [
     {
@@ -1506,6 +1506,36 @@
       "firstSeen": "2026-11-25T13:42:34.440Z"
     },
     {
+      "id": "150184",
+      "title": "28° Trofeo ACSI Citta`di Brescia",
+      "dateStart": "2027-01-31",
+      "dateEnd": "2027-01-31",
+      "citta": "Brescia",
+      "provincia": "BS",
+      "comitato": "lombardia",
+      "vasca": "Vasca da 25m",
+      "tipo": "Extrafederale",
+      "categorie": "",
+      "organizzazione": "A.S.D. NUOTO MASTER BRESCIA",
+      "impianto": "PISCINA COMUNALE LAMARMORA",
+      "indirizzo": "VIA RODI, 20 - Brescia (BS)",
+      "iscrizioni": "20/12 - 26/01 23:45",
+      "tempiLimite": "SI",
+      "info": {
+        "Organizzazione": "A.S.D. NUOTO MASTER BRESCIA",
+        "Impianto": "PISCINA COMUNALE LAMARMORA",
+        "Sede": "VIA RODI, 20 - Brescia (BS)",
+        "Base Vasca": "25",
+        "Tempi Limite": "SI",
+        "Inizio/Chiusura iscrizioni": "20/12 - 26/01 23:45"
+      },
+      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMTg0LnBkZg==",
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150184:evento.html",
+      "firstSeen": "2026-12-20T11:53:58.287Z"
+    },
+    {
       "id": "150289",
       "title": "Campionato Regionale Master Veneto 2027",
       "dateStart": "2027-02-05",
@@ -1594,6 +1624,36 @@
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150281:campionato-regionale-master-marche.html",
       "firstSeen": "2026-12-15T13:48:24.501Z"
+    },
+    {
+      "id": "150283",
+      "title": "Campionato Regionale Master Piemonte",
+      "dateStart": "2027-02-06",
+      "dateEnd": "2027-02-07",
+      "citta": "Torino",
+      "provincia": "TO",
+      "comitato": "piemonte-valle-d-aosta",
+      "vasca": "Vasca da 25m",
+      "tipo": "Extrafederale",
+      "categorie": "",
+      "organizzazione": "COMITATO REGIONALE PIEMONTE",
+      "impianto": "PALAZZO DEL NUOTO",
+      "indirizzo": "VIA FILADELFIA, 89 - Torino (TO)",
+      "iscrizioni": "13/01 - 27/01 12:00",
+      "tempiLimite": "SI",
+      "info": {
+        "Organizzazione": "COMITATO REGIONALE PIEMONTE",
+        "Impianto": "PALAZZO DEL NUOTO",
+        "Sede": "VIA FILADELFIA, 89 - Torino (TO)",
+        "Base Vasca": "25",
+        "Tempi Limite": "SI",
+        "Inizio/Chiusura iscrizioni": "13/01 - 27/01 12:00"
+      },
+      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMjgzLnBkZg==",
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150283:campionato-regionale-master-piemonte.html",
+      "firstSeen": "2026-12-20T11:53:58.287Z"
     },
     {
       "id": "150271",
