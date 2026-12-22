@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-22T00:19:11.756Z",
+  "updatedAt": "2026-12-22T13:47:49.536Z",
   "sector": "agonisti",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html",
-  "count": 401,
+  "count": 405,
   "detailErrors": 0,
   "events": [
     {
@@ -7159,7 +7159,7 @@
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNTc4LnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwNTc4LnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150578:campionato-regionale-invernale-assoluto.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -7674,7 +7674,7 @@
       },
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwOTMyLnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150932:coppa-brema-basilicata.html",
       "firstSeen": "2026-12-09T20:28:17.014Z"
     },
@@ -7866,7 +7866,7 @@
       },
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwNjkxLnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150691:preliminare-campionato-nazionale-coppa-caduti-di-brema.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -8123,7 +8123,7 @@
       },
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwOTM0LnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150934:xmas-cup-basilicata.html",
       "firstSeen": "2026-12-09T20:28:17.014Z"
     },
@@ -8566,7 +8566,7 @@
       "organizzazione": "FIN PLUS SOCIETA' SPORTIVA DILETTANTISTICA A r.l.",
       "impianto": "CENTRO FEDERALE - PIETRALATA",
       "indirizzo": "VIA ACHILLE DE ZIGNO, SNC - Roma (RM)",
-      "iscrizioni": "17/12 - 17/12",
+      "iscrizioni": "22/12 - 22/12",
       "tempiLimite": "NO",
       "info": {
         "Competizione": "Extrafederale",
@@ -8576,7 +8576,7 @@
         "Sede": "VIA ACHILLE DE ZIGNO, SNC - Roma (RM)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Esordienti A, Esordienti B",
-        "Inizio/Chiusura iscrizioni": "17/12 - 17/12",
+        "Inizio/Chiusura iscrizioni": "22/12 - 22/12",
         "Tempi Limite": "NO"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNjY0LnBkZg==",
@@ -8877,6 +8877,38 @@
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150338:6°-trofeo-esordienti.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
+    },
+    {
+      "id": "151071",
+      "title": "Ammissione Campionato Regionale di Categoria ed Assoluto (3° Parte)",
+      "dateStart": "2027-01-10",
+      "dateEnd": "2027-01-10",
+      "citta": "Fano",
+      "provincia": "PU",
+      "comitato": "marche",
+      "vasca": "Vasca da 25m",
+      "tipo": "Federale",
+      "categorie": "Assoluti",
+      "organizzazione": "COMITATO REGIONALE MARCHE",
+      "impianto": "STADIO DEL NUOTO DI FANO",
+      "indirizzo": "VIA INGUALCHIERA, 1 - Fano (PU)",
+      "iscrizioni": "28/12 - 05/01",
+      "tempiLimite": "SI",
+      "info": {
+        "Competizione": "Federale",
+        "Organizzazione": "COMITATO REGIONALE MARCHE",
+        "Impianto": "STADIO DEL NUOTO DI FANO",
+        "Sede": "VIA INGUALCHIERA, 1 - Fano (PU)",
+        "Base Vasca": "25m",
+        "Categorie Ammesse": "Assoluti",
+        "Inizio/Chiusura iscrizioni": "28/12 - 05/01",
+        "Tempi Limite": "SI"
+      },
+      "locandinaUrl": null,
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/151071:ammissione-campionato-regionale-di-categoria-ed-assoluto-3°-parte.html",
+      "firstSeen": "2026-12-22T13:47:49.536Z"
     },
     {
       "id": "150912",
@@ -9236,6 +9268,38 @@
       "firstSeen": "2026-12-01T01:40:23.242Z"
     },
     {
+      "id": "151073",
+      "title": "Knock Out Sprint Esordienti A",
+      "dateStart": "2027-01-16",
+      "dateEnd": "2027-01-16",
+      "citta": "Pesaro",
+      "provincia": "PU",
+      "comitato": "marche",
+      "vasca": "Vasca da 50m",
+      "tipo": "Federale",
+      "categorie": "Esordienti A",
+      "organizzazione": "COMITATO REGIONALE MARCHE",
+      "impianto": "PISCINA PARCO DELLA PACE - OSVALDO BERTI",
+      "indirizzo": "VIA REDIPUGLIA, 34 - Pesaro (PU)",
+      "iscrizioni": "04/01 - 12/01",
+      "tempiLimite": "SI",
+      "info": {
+        "Competizione": "Federale",
+        "Organizzazione": "COMITATO REGIONALE MARCHE",
+        "Impianto": "PISCINA PARCO DELLA PACE - OSVALDO BERTI",
+        "Sede": "VIA REDIPUGLIA, 34 - Pesaro (PU)",
+        "Base Vasca": "50m",
+        "Categorie Ammesse": "Esordienti A",
+        "Inizio/Chiusura iscrizioni": "04/01 - 12/01",
+        "Tempi Limite": "SI"
+      },
+      "locandinaUrl": null,
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/151073:knock-out-sprint-esordienti-a.html",
+      "firstSeen": "2026-12-22T13:47:49.536Z"
+    },
+    {
       "id": "150864",
       "title": "Quarto trofeo WINTER Sogisport Nibionno",
       "dateStart": "2027-01-16",
@@ -9346,7 +9410,7 @@
       "organizzazione": "A.S.D. NUOTO VALDINIEVOLE",
       "impianto": "PISCINE INTERCOMUNALI LARCIANO - LAMPORECCHIO",
       "indirizzo": "VIA GUGLIELMO MARCONI, 878 - Larciano (PT)",
-      "iscrizioni": "26/10 - 11/12",
+      "iscrizioni": "26/10 - 22/12",
       "tempiLimite": "NO",
       "info": {
         "Competizione": "Extrafederale",
@@ -9356,7 +9420,7 @@
         "Sede": "VIA GUGLIELMO MARCONI, 878 - Larciano (PT)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Assoluti",
-        "Inizio/Chiusura iscrizioni": "26/10 - 11/12",
+        "Inizio/Chiusura iscrizioni": "26/10 - 22/12",
         "Tempi Limite": "NO"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMzg0LnBkZg==",
@@ -9572,7 +9636,7 @@
       "organizzazione": "COOPERNUOTO S.C.S.D.",
       "impianto": "PISCINA COMUNALE DI MIRANDOLA",
       "indirizzo": "VIA DORANDO PIETRI, 9 - Mirandola (MO)",
-      "iscrizioni": "04/01 - 10/01",
+      "iscrizioni": "22/12 - 22/12",
       "tempiLimite": "NO",
       "info": {
         "Competizione": "Extrafederale",
@@ -9582,7 +9646,7 @@
         "Sede": "VIA DORANDO PIETRI, 9 - Mirandola (MO)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Assoluti",
-        "Inizio/Chiusura iscrizioni": "04/01 - 10/01",
+        "Inizio/Chiusura iscrizioni": "22/12 - 22/12",
         "Tempi Limite": "NO"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwOTU0LnBkZg==",
@@ -9714,7 +9778,7 @@
         "Inizio/Chiusura iscrizioni": "07/01 - 13/01",
         "Tempi Limite": "SI"
       },
-      "locandinaUrl": null,
+      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNjI4LnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150628:evento.html",
@@ -9746,7 +9810,7 @@
         "Inizio/Chiusura iscrizioni": "07/01 - 13/01",
         "Tempi Limite": "SI"
       },
-      "locandinaUrl": null,
+      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNjMwLnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150630:evento.html",
@@ -9778,7 +9842,7 @@
         "Inizio/Chiusura iscrizioni": "07/01 - 13/01",
         "Tempi Limite": "SI"
       },
-      "locandinaUrl": null,
+      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwOTcxLnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150971:evento.html",
@@ -10205,6 +10269,38 @@
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
     {
+      "id": "151077",
+      "title": "Manifestazione Provinciale Esordienti A e B (3° Parte)",
+      "dateStart": "2027-01-24",
+      "dateEnd": "2027-01-24",
+      "citta": "Ancona",
+      "provincia": "AN",
+      "comitato": "marche",
+      "vasca": "Vasca da 25m",
+      "tipo": "Federale",
+      "categorie": "Esordienti A, Esordienti B, Assoluti",
+      "organizzazione": "COMITATO REGIONALE MARCHE",
+      "impianto": "STADIO DEL NUOTO DI FANO",
+      "indirizzo": "VIA INGUALCHIERA, 1 - Fano (PU)",
+      "iscrizioni": "11/01 - 19/01",
+      "tempiLimite": "SI",
+      "info": {
+        "Competizione": "Federale",
+        "Organizzazione": "COMITATO REGIONALE MARCHE",
+        "Impianto": "STADIO DEL NUOTO DI FANO",
+        "Sede": "VIA INGUALCHIERA, 1 - Fano (PU)",
+        "Base Vasca": "25m",
+        "Categorie Ammesse": "Esordienti A, Esordienti B, Assoluti",
+        "Inizio/Chiusura iscrizioni": "11/01 - 19/01",
+        "Tempi Limite": "SI"
+      },
+      "locandinaUrl": null,
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/151077:manifestazione-provinciale-esordienti-a-e-b-3°-parte.html",
+      "firstSeen": "2026-12-22T13:47:49.536Z"
+    },
+    {
       "id": "150696",
       "title": "V^ TROFEO DEL BACCHINO",
       "dateStart": "2027-01-24",
@@ -10284,7 +10380,7 @@
       "organizzazione": "A.S.D. SIENA NUOTO",
       "impianto": "PISCINA ACQUACALDA",
       "indirizzo": "VIA BANCHI, SNC - Siena (SI)",
-      "iscrizioni": "21/10 - 18/01",
+      "iscrizioni": "21/10 - 22/12",
       "tempiLimite": "NO",
       "info": {
         "Competizione": "Extrafederale",
@@ -10294,7 +10390,7 @@
         "Sede": "VIA BANCHI, SNC - Siena (SI)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Esordienti A, Esordienti B, Assoluti",
-        "Inizio/Chiusura iscrizioni": "21/10 - 18/01",
+        "Inizio/Chiusura iscrizioni": "21/10 - 22/12",
         "Tempi Limite": "NO"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMzM5LnBkZg==",
@@ -10857,6 +10953,38 @@
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150835:iii-trofeo-sisport-esordienti.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
+    },
+    {
+      "id": "151075",
+      "title": "1° Fase Camp. Reg. Promozionale di nuoto FISDIR",
+      "dateStart": "2027-02-07",
+      "dateEnd": "2027-02-07",
+      "citta": "Fermo",
+      "provincia": "FM",
+      "comitato": "marche",
+      "vasca": "Vasca da 25m",
+      "tipo": "Extrafederale",
+      "categorie": "Assoluti",
+      "organizzazione": "COMITATO REGIONALE MARCHE",
+      "impianto": "PISCINA COMUNALE FERMO",
+      "indirizzo": "LARGO G.TEODORI, SNC - Fermo (FM)",
+      "iscrizioni": "01/02 - 05/02",
+      "tempiLimite": "NO",
+      "info": {
+        "Competizione": "Extrafederale",
+        "Organizzazione": "COMITATO REGIONALE MARCHE",
+        "Impianto": "PISCINA COMUNALE FERMO",
+        "Sede": "LARGO G.TEODORI, SNC - Fermo (FM)",
+        "Base Vasca": "25m",
+        "Categorie Ammesse": "Assoluti",
+        "Inizio/Chiusura iscrizioni": "01/02 - 05/02",
+        "Tempi Limite": "NO"
+      },
+      "locandinaUrl": null,
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/151075:1°-fase-camp-reg-promozionale-di-nuoto-fisdir.html",
+      "firstSeen": "2026-12-22T13:47:49.536Z"
     },
     {
       "id": "150675",
