@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T14:48:25.088Z",
+  "updatedAt": "2026-12-22T00:19:11.756Z",
   "sector": "agonisti",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html",
@@ -6964,7 +6964,7 @@
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNzc3LnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwNzc3LnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150777:13°-trofeo-citta-di-fermo-13°-memorial-paolo-luciani.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -6997,7 +6997,7 @@
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNzU0LnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwNzU0LnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150754:4°-trofeo-citta-di-terni-4°-memorial-alberto-franceschini-e-pietro-ragni.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -7063,7 +7063,7 @@
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNzExLnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwNzExLnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150711:evento.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -8369,7 +8369,7 @@
       "organizzazione": "RARI NANTES ROMAGNA ASD",
       "impianto": "FORLI' PISCINA COMUNALE",
       "indirizzo": "VIA TURATI, 17/19 - Forlì (FC)",
-      "iscrizioni": "26/10 - 21/12",
+      "iscrizioni": "26/10 - 25/12",
       "tempiLimite": "NO",
       "info": {
         "Competizione": "Extrafederale",
@@ -8379,7 +8379,7 @@
         "Sede": "VIA TURATI, 17/19 - Forlì (FC)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Seniores, Cadetti, Juniores, Ragazzi, Esordienti A, Esordienti B, Assoluti",
-        "Inizio/Chiusura iscrizioni": "26/10 - 21/12",
+        "Inizio/Chiusura iscrizioni": "26/10 - 25/12",
         "Tempi Limite": "NO"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMzg5LnBkZg==",
@@ -8859,7 +8859,7 @@
       "organizzazione": "A.S.D. SIENA NUOTO",
       "impianto": "PISCINA ACQUACALDA",
       "indirizzo": "VIA BANCHI, SNC - Siena (SI)",
-      "iscrizioni": "17/10 - 21/12",
+      "iscrizioni": "21/12 - 21/12",
       "tempiLimite": "NO",
       "info": {
         "Competizione": "Extrafederale",
@@ -8869,7 +8869,7 @@
         "Sede": "VIA BANCHI, SNC - Siena (SI)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Esordienti A, Esordienti B",
-        "Inizio/Chiusura iscrizioni": "17/10 - 21/12",
+        "Inizio/Chiusura iscrizioni": "21/12 - 21/12",
         "Tempi Limite": "NO"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMzM4LnBkZg==",
@@ -9379,7 +9379,7 @@
       "organizzazione": "A.S.D. FANUM FORTUNAE NUOTO FANO",
       "impianto": "STADIO DEL NUOTO DI FANO",
       "indirizzo": "VIA INGUALCHIERA, 1 - Fano (PU)",
-      "iscrizioni": "21/12 - 21/12",
+      "iscrizioni": "22/12 - 22/12",
       "tempiLimite": "SI",
       "info": {
         "Competizione": "Extrafederale",
@@ -9389,7 +9389,7 @@
         "Sede": "VIA INGUALCHIERA, 1 - Fano (PU)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Esordienti A, Esordienti B",
-        "Inizio/Chiusura iscrizioni": "21/12 - 21/12",
+        "Inizio/Chiusura iscrizioni": "22/12 - 22/12",
         "Tempi Limite": "SI"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwODQ0LnBkZg==",
@@ -10350,7 +10350,7 @@
       "organizzazione": "ZERO9 TEAM S.S.D. A R.L.",
       "impianto": "ZERO9",
       "indirizzo": "VIA CINA, 91 - Roma (RM)",
-      "iscrizioni": "25/11 - 25/01",
+      "iscrizioni": "25/11 - 21/12",
       "tempiLimite": "SI",
       "info": {
         "Competizione": "Extrafederale",
@@ -10360,7 +10360,7 @@
         "Sede": "VIA CINA, 91 - Roma (RM)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Assoluti",
-        "Inizio/Chiusura iscrizioni": "25/11 - 25/01",
+        "Inizio/Chiusura iscrizioni": "25/11 - 21/12",
         "Tempi Limite": "SI"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNzI3LnBkZg==",
