@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-22T13:47:32.473Z",
+  "updatedAt": "2026-12-22T22:54:04.571Z",
   "sector": "master",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html",
-  "count": 62,
+  "count": 63,
   "detailErrors": 0,
   "events": [
     {
@@ -1534,6 +1534,36 @@
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150184:evento.html",
       "firstSeen": "2026-12-20T11:53:58.287Z"
+    },
+    {
+      "id": "150291",
+      "title": "Campionato Regionale Master Puglia",
+      "dateStart": "2027-01-31",
+      "dateEnd": "2027-02-21",
+      "citta": "Bari",
+      "provincia": "BA",
+      "comitato": "puglia",
+      "vasca": "Vasca da 25m",
+      "tipo": "Extrafederale",
+      "categorie": "",
+      "organizzazione": "COMITATO REGIONALE PUGLIA",
+      "impianto": "STADIO DEL NUOTO BARI",
+      "indirizzo": "VIALE DI MARATONA, 3 - Bari (BA)",
+      "iscrizioni": "27/12 - 24/01 23:45",
+      "tempiLimite": "SI",
+      "info": {
+        "Organizzazione": "COMITATO REGIONALE PUGLIA",
+        "Impianto": "STADIO DEL NUOTO BARI",
+        "Sede": "VIALE DI MARATONA, 3 - Bari (BA)",
+        "Base Vasca": "25",
+        "Tempi Limite": "SI",
+        "Inizio/Chiusura iscrizioni": "27/12 - 24/01 23:45"
+      },
+      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMjkxLnBkZg==",
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150291:campionato-regionale-master-puglia.html",
+      "firstSeen": "2026-12-22T22:54:04.571Z"
     },
     {
       "id": "150289",
