@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T22:54:20.320Z",
+  "updatedAt": "2026-12-23T05:40:05.071Z",
   "sector": "agonisti",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html",
@@ -7095,7 +7095,7 @@
       },
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwODkwLnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150890:campionato-nazionale-a-squadre-coppa-caduti-di-brema-fase-regionale.html",
       "firstSeen": "2026-12-08T01:44:24.483Z"
     },
@@ -7834,7 +7834,7 @@
       },
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwOTMxLnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150931:meeting-gare-lunghe-in-v-corta.html",
       "firstSeen": "2026-12-09T20:28:17.014Z"
     },
