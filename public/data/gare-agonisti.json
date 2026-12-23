@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:29:34.546Z",
+  "updatedAt": "2026-12-23T22:45:39.826Z",
   "sector": "agonisti",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html",
@@ -8187,7 +8187,7 @@
       },
       "locandinaUrl": null,
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwOTc3LnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150977:campionato-nazionale-coppa-caduti-di-brema.html",
       "firstSeen": "2026-12-15T13:48:39.443Z"
     },
@@ -8219,7 +8219,7 @@
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNzg0LnBkZg==",
       "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
+      "risultatiUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL3Jpc3VsdGF0aS8wMDAwMTUwNzg0LnBkZg==",
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150784:campionato-nazionale-a-squadre-coppa-caduti-di-brema-liguria.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
@@ -8697,7 +8697,7 @@
       "organizzazione": "SPORT & FITNESS S.R.L. S.S.D.",
       "impianto": "PISCINA COMUNALE LAMARMORA",
       "indirizzo": "VIA RODI, 20 - Brescia (BS)",
-      "iscrizioni": "09/11 - 17/12",
+      "iscrizioni": "09/11 - 23/12",
       "tempiLimite": "NO",
       "info": {
         "Competizione": "Extrafederale",
@@ -8707,7 +8707,7 @@
         "Sede": "VIA RODI, 20 - Brescia (BS)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Esordienti A, Esordienti B, Assoluti",
-        "Inizio/Chiusura iscrizioni": "09/11 - 17/12",
+        "Inizio/Chiusura iscrizioni": "09/11 - 23/12",
         "Tempi Limite": "NO"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNDU3LnBkZg==",
@@ -10216,7 +10216,7 @@
       "organizzazione": "A.S.D.CIRCOLO NUOTO LUCCA",
       "impianto": "PISCINA I.T.I.S. FERMI DI LUCCA",
       "indirizzo": "VIA CARLO PIAGGIA, SNC - Lucca (LU)",
-      "iscrizioni": "02/11 - 15/01",
+      "iscrizioni": "02/11 - 23/12",
       "tempiLimite": "SI",
       "info": {
         "Competizione": "Extrafederale",
@@ -10226,7 +10226,7 @@
         "Sede": "VIA CARLO PIAGGIA, SNC - Lucca (LU)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Seniores, Cadetti, Juniores, Ragazzi, Assoluti",
-        "Inizio/Chiusura iscrizioni": "02/11 - 15/01",
+        "Inizio/Chiusura iscrizioni": "02/11 - 23/12",
         "Tempi Limite": "SI"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNTA4LnBkZg==",
