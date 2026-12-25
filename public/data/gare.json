@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-25T05:31:15.964Z",
+  "updatedAt": "2026-12-25T13:28:04.454Z",
   "sector": "master",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html",
-  "count": 63,
+  "count": 65,
   "detailErrors": 0,
   "events": [
     {
@@ -1506,6 +1506,36 @@
       "firstSeen": "2026-11-25T13:42:34.440Z"
     },
     {
+      "id": "150185",
+      "title": "21° Trofeo S. Agata",
+      "dateStart": "2027-01-31",
+      "dateEnd": "2027-01-31",
+      "citta": "Catania",
+      "provincia": "CT",
+      "comitato": "sicilia",
+      "vasca": "Vasca da 25m",
+      "tipo": "Extrafederale",
+      "categorie": "",
+      "organizzazione": "POSEIDON SPORTING CLUB ASSOCIAZIONE SPORTIVA DILETTANTISTICA",
+      "impianto": "PISCINA COMINALE NESIMA",
+      "indirizzo": "CITTADELLA SPORT NESIMA VIA F. EREDIA, SNC - Catania (CT)",
+      "iscrizioni": "04/01 - 23/01 23:45",
+      "tempiLimite": "SI",
+      "info": {
+        "Organizzazione": "POSEIDON SPORTING CLUB ASSOCIAZIONE SPORTIVA DILETTANTISTICA",
+        "Impianto": "PISCINA COMINALE NESIMA",
+        "Sede": "CITTADELLA SPORT NESIMA VIA F. EREDIA, SNC - Catania (CT)",
+        "Base Vasca": "25",
+        "Tempi Limite": "SI",
+        "Inizio/Chiusura iscrizioni": "04/01 - 23/01 23:45"
+      },
+      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMTg1LnBkZg==",
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150185:21°-trofeo-s-agata.html",
+      "firstSeen": "2026-12-25T13:28:04.454Z"
+    },
+    {
       "id": "150184",
       "title": "28° Trofeo ACSI Citta`di Brescia",
       "dateStart": "2027-01-31",
@@ -1744,6 +1774,36 @@
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150279:campionato-regionale-master-liguria.html",
       "firstSeen": "2026-11-25T13:42:34.440Z"
+    },
+    {
+      "id": "150282",
+      "title": "Campionato Regionale Master Molise",
+      "dateStart": "2027-02-07",
+      "dateEnd": "2027-02-07",
+      "citta": "Campodipietra",
+      "provincia": "CB",
+      "comitato": "molise",
+      "vasca": "Vasca da 25m",
+      "tipo": "Extrafederale",
+      "categorie": "",
+      "organizzazione": "DELEGAZIONE MOLISE",
+      "impianto": "CENTRO SPORTIVO PUNTO COM - M2",
+      "indirizzo": "CONTRADA SELVA, 29 - Campodipietra (CB)",
+      "iscrizioni": "15/01 - 02/02 23:45",
+      "tempiLimite": "SI",
+      "info": {
+        "Organizzazione": "DELEGAZIONE MOLISE",
+        "Impianto": "CENTRO SPORTIVO PUNTO COM - M2",
+        "Sede": "CONTRADA SELVA, 29 - Campodipietra (CB)",
+        "Base Vasca": "25",
+        "Tempi Limite": "SI",
+        "Inizio/Chiusura iscrizioni": "15/01 - 02/02 23:45"
+      },
+      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMjgyLnBkZg==",
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150282:campionato-regionale-master-molise.html",
+      "firstSeen": "2026-12-25T13:28:04.454Z"
     },
     {
       "id": "150288",
