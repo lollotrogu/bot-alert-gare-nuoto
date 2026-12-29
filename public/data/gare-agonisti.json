@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-29T01:41:33.851Z",
+  "updatedAt": "2026-12-29T14:50:35.103Z",
   "sector": "agonisti",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html",
-  "count": 412,
+  "count": 413,
   "detailErrors": 0,
   "events": [
     {
@@ -9152,7 +9152,7 @@
       "organizzazione": "LANCIANO SPORT CENTER S.S.D. A R.L.",
       "impianto": "PARCO PISCINE COMUNALI LE GEMELLE",
       "indirizzo": "VIA GABRIELE D'ANNUNZIO, SNC - Lanciano (CH)",
-      "iscrizioni": "09/11 - 28/12",
+      "iscrizioni": "09/11 - 29/12",
       "tempiLimite": "NO",
       "info": {
         "Competizione": "Extrafederale",
@@ -9162,7 +9162,7 @@
         "Sede": "VIA GABRIELE D'ANNUNZIO, SNC - Lanciano (CH)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Assoluti",
-        "Inizio/Chiusura iscrizioni": "09/11 - 28/12",
+        "Inizio/Chiusura iscrizioni": "09/11 - 29/12",
         "Tempi Limite": "NO"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMzIwLnBkZg==",
@@ -9410,7 +9410,7 @@
       "organizzazione": "A.S.D. NUOTO VALDINIEVOLE",
       "impianto": "PISCINE INTERCOMUNALI LARCIANO - LAMPORECCHIO",
       "indirizzo": "VIA GUGLIELMO MARCONI, 878 - Larciano (PT)",
-      "iscrizioni": "28/12 - 28/12",
+      "iscrizioni": "29/12 - 29/12",
       "tempiLimite": "NO",
       "info": {
         "Competizione": "Extrafederale",
@@ -9420,7 +9420,7 @@
         "Sede": "VIA GUGLIELMO MARCONI, 878 - Larciano (PT)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Assoluti",
-        "Inizio/Chiusura iscrizioni": "28/12 - 28/12",
+        "Inizio/Chiusura iscrizioni": "29/12 - 29/12",
         "Tempi Limite": "NO"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMzg0LnBkZg==",
@@ -10638,7 +10638,7 @@
       "organizzazione": "ZERO9 TEAM S.S.D. A R.L.",
       "impianto": "ZERO9",
       "indirizzo": "VIA CINA, 91 - Roma (RM)",
-      "iscrizioni": "25/11 - 28/12",
+      "iscrizioni": "25/11 - 29/12",
       "tempiLimite": "SI",
       "info": {
         "Competizione": "Extrafederale",
@@ -10648,7 +10648,7 @@
         "Sede": "VIA CINA, 91 - Roma (RM)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Assoluti",
-        "Inizio/Chiusura iscrizioni": "25/11 - 28/12",
+        "Inizio/Chiusura iscrizioni": "25/11 - 29/12",
         "Tempi Limite": "SI"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNzI3LnBkZg==",
@@ -10656,6 +10656,38 @@
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150727:8°-trofeo-champions-of-the-future-categorie-rag-jun-ass-gran-prix-speedo.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
+    },
+    {
+      "id": "151037",
+      "title": "Campionato Regionale Primaverile - Coppa Sant 2027 Es. A e Es. B - 1ª qualificazione",
+      "dateStart": "2027-01-30",
+      "dateEnd": "2027-01-31",
+      "citta": "Roma",
+      "provincia": "RM",
+      "comitato": "lazio",
+      "vasca": "Vasca da 25m",
+      "tipo": "Federale",
+      "categorie": "Esordienti A, Esordienti B",
+      "organizzazione": "COMITATO REGIONALE LAZIO",
+      "impianto": "CENTRO FEDERALE - PIETRALATA",
+      "indirizzo": "VIA ACHILLE DE ZIGNO, SNC - Roma (RM)",
+      "iscrizioni": "04/01 - 21/01",
+      "tempiLimite": "NO",
+      "info": {
+        "Competizione": "Federale",
+        "Organizzazione": "COMITATO REGIONALE LAZIO",
+        "Impianto": "CENTRO FEDERALE - PIETRALATA",
+        "Sede": "VIA ACHILLE DE ZIGNO, SNC - Roma (RM)",
+        "Base Vasca": "25m",
+        "Categorie Ammesse": "Esordienti A, Esordienti B",
+        "Inizio/Chiusura iscrizioni": "04/01 - 21/01",
+        "Tempi Limite": "NO"
+      },
+      "locandinaUrl": null,
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/151037:campionato-regionale-primaverile-coppa-sant-2027-es-a-e-es-b-1ª-qualificazione.html",
+      "firstSeen": "2026-12-29T14:50:35.103Z"
     },
     {
       "id": "150921",
@@ -11827,6 +11859,39 @@
       "firstSeen": "2026-12-21T14:48:25.088Z"
     },
     {
+      "id": "151093",
+      "title": "14^ coppa esordienti Città di Follonica",
+      "dateStart": "2027-02-28",
+      "dateEnd": "2027-02-28",
+      "citta": "Follonica",
+      "provincia": "GR",
+      "comitato": "toscana",
+      "vasca": "Vasca da 25m",
+      "tipo": "Extrafederale",
+      "categorie": "Esordienti A, Esordienti B",
+      "organizzazione": "AMATORI NUOTO FOLLONICA S.S.D. A R.L.",
+      "impianto": "PISCINA COMUNALE FOLLONICA",
+      "indirizzo": "VIA RAFFAELE SANZIO, SNC - Follonica (GR)",
+      "iscrizioni": "01/01 - 15/02",
+      "tempiLimite": "NO",
+      "info": {
+        "Competizione": "Extrafederale",
+        "Comitato": "COMITATO REGIONALE TOSCANA",
+        "Organizzazione": "AMATORI NUOTO FOLLONICA S.S.D. A R.L.",
+        "Impianto": "PISCINA COMUNALE FOLLONICA",
+        "Sede": "VIA RAFFAELE SANZIO, SNC - Follonica (GR)",
+        "Base Vasca": "25m",
+        "Categorie Ammesse": "Esordienti A, Esordienti B",
+        "Inizio/Chiusura iscrizioni": "01/01 - 15/02",
+        "Tempi Limite": "NO"
+      },
+      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUxMDkzLnBkZg==",
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/151093:evento.html",
+      "firstSeen": "2026-12-29T01:41:33.851Z"
+    },
+    {
       "id": "150221",
       "title": "2° MEETING NUOTO SCANDICCI ESORDIENTI",
       "dateStart": "2027-02-28",
@@ -11891,39 +11956,6 @@
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150442:i-dogi-spring-edition-venice-swimming-trophy.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
-    },
-    {
-      "id": "151093",
-      "title": "NAZIONALI",
-      "dateStart": "2027-02-28",
-      "dateEnd": "2027-02-28",
-      "citta": "Follonica",
-      "provincia": "GR",
-      "comitato": "toscana",
-      "vasca": "Vasca da 25m",
-      "tipo": "Extrafederale",
-      "categorie": "Esordienti A, Esordienti B",
-      "organizzazione": "AMATORI NUOTO FOLLONICA S.S.D. A R.L.",
-      "impianto": "PISCINA COMUNALE FOLLONICA",
-      "indirizzo": "VIA RAFFAELE SANZIO, SNC - Follonica (GR)",
-      "iscrizioni": "01/01 - 15/02",
-      "tempiLimite": "NO",
-      "info": {
-        "Competizione": "Extrafederale",
-        "Comitato": "COMITATO REGIONALE TOSCANA",
-        "Organizzazione": "AMATORI NUOTO FOLLONICA S.S.D. A R.L.",
-        "Impianto": "PISCINA COMUNALE FOLLONICA",
-        "Sede": "VIA RAFFAELE SANZIO, SNC - Follonica (GR)",
-        "Base Vasca": "25m",
-        "Categorie Ammesse": "Esordienti A, Esordienti B",
-        "Inizio/Chiusura iscrizioni": "01/01 - 15/02",
-        "Tempi Limite": "NO"
-      },
-      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUxMDkzLnBkZg==",
-      "iscrizioniUrl": "http://portale.federnuoto.it/",
-      "risultatiUrl": null,
-      "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/151093:nazionali.html",
-      "firstSeen": "2026-12-29T01:41:33.851Z"
     },
     {
       "id": "151059",
