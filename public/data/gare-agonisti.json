@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-28T16:05:46.005Z",
+  "updatedAt": "2026-12-29T01:41:33.851Z",
   "sector": "agonisti",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html",
-  "count": 411,
+  "count": 412,
   "detailErrors": 0,
   "events": [
     {
@@ -9439,11 +9439,11 @@
       "comitato": "marche",
       "vasca": "Vasca da 25m",
       "tipo": "Extrafederale",
-      "categorie": "Esordienti A, Esordienti B, Assoluti",
+      "categorie": "Esordienti A, Esordienti B",
       "organizzazione": "A.S.D. FANUM FORTUNAE NUOTO FANO",
       "impianto": "STADIO DEL NUOTO DI FANO",
       "indirizzo": "VIA INGUALCHIERA, 1 - Fano (PU)",
-      "iscrizioni": "28/12 - 28/12",
+      "iscrizioni": "28/12 - 08/01",
       "tempiLimite": "SI",
       "info": {
         "Competizione": "Extrafederale",
@@ -9452,8 +9452,8 @@
         "Impianto": "STADIO DEL NUOTO DI FANO",
         "Sede": "VIA INGUALCHIERA, 1 - Fano (PU)",
         "Base Vasca": "25m",
-        "Categorie Ammesse": "Esordienti A, Esordienti B, Assoluti",
-        "Inizio/Chiusura iscrizioni": "28/12 - 28/12",
+        "Categorie Ammesse": "Esordienti A, Esordienti B",
+        "Inizio/Chiusura iscrizioni": "28/12 - 08/01",
         "Tempi Limite": "SI"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwODQ0LnBkZg==",
@@ -10638,7 +10638,7 @@
       "organizzazione": "ZERO9 TEAM S.S.D. A R.L.",
       "impianto": "ZERO9",
       "indirizzo": "VIA CINA, 91 - Roma (RM)",
-      "iscrizioni": "25/11 - 21/12",
+      "iscrizioni": "25/11 - 28/12",
       "tempiLimite": "SI",
       "info": {
         "Competizione": "Extrafederale",
@@ -10648,7 +10648,7 @@
         "Sede": "VIA CINA, 91 - Roma (RM)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Assoluti",
-        "Inizio/Chiusura iscrizioni": "25/11 - 21/12",
+        "Inizio/Chiusura iscrizioni": "25/11 - 28/12",
         "Tempi Limite": "SI"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNzI3LnBkZg==",
@@ -11094,7 +11094,7 @@
       "organizzazione": "A.S.D. FANUM FORTUNAE NUOTO FANO",
       "impianto": "STADIO DEL NUOTO DI FANO",
       "indirizzo": "VIA INGUALCHIERA, 1 - Fano (PU)",
-      "iscrizioni": "11/01 - 29/01",
+      "iscrizioni": "12/01 - 12/01",
       "tempiLimite": "SI",
       "info": {
         "Competizione": "Extrafederale",
@@ -11104,7 +11104,7 @@
         "Sede": "VIA INGUALCHIERA, 1 - Fano (PU)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Juniores, Ragazzi, Assoluti",
-        "Inizio/Chiusura iscrizioni": "11/01 - 29/01",
+        "Inizio/Chiusura iscrizioni": "12/01 - 12/01",
         "Tempi Limite": "SI"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwODQzLnBkZg==",
@@ -11387,7 +11387,7 @@
       "organizzazione": "TEAM NUOTO MODENA ASSOCIAZIONE SPORTIVA DILETTANTISTICA",
       "impianto": "SASSUOLO PISCINA COMUNALE",
       "indirizzo": "VIA NIEVO, 12 - Sassuolo (MO)",
-      "iscrizioni": "12/12 - 12/12",
+      "iscrizioni": "30/12 - 30/12",
       "tempiLimite": "NO",
       "info": {
         "Competizione": "Extrafederale",
@@ -11397,7 +11397,7 @@
         "Sede": "VIA NIEVO, 12 - Sassuolo (MO)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Assoluti",
-        "Inizio/Chiusura iscrizioni": "12/12 - 12/12",
+        "Inizio/Chiusura iscrizioni": "30/12 - 30/12",
         "Tempi Limite": "NO"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMzI1LnBkZg==",
@@ -11891,6 +11891,39 @@
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150442:i-dogi-spring-edition-venice-swimming-trophy.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
+    },
+    {
+      "id": "151093",
+      "title": "NAZIONALI",
+      "dateStart": "2027-02-28",
+      "dateEnd": "2027-02-28",
+      "citta": "Follonica",
+      "provincia": "GR",
+      "comitato": "toscana",
+      "vasca": "Vasca da 25m",
+      "tipo": "Extrafederale",
+      "categorie": "Esordienti A, Esordienti B",
+      "organizzazione": "AMATORI NUOTO FOLLONICA S.S.D. A R.L.",
+      "impianto": "PISCINA COMUNALE FOLLONICA",
+      "indirizzo": "VIA RAFFAELE SANZIO, SNC - Follonica (GR)",
+      "iscrizioni": "01/01 - 15/02",
+      "tempiLimite": "NO",
+      "info": {
+        "Competizione": "Extrafederale",
+        "Comitato": "COMITATO REGIONALE TOSCANA",
+        "Organizzazione": "AMATORI NUOTO FOLLONICA S.S.D. A R.L.",
+        "Impianto": "PISCINA COMUNALE FOLLONICA",
+        "Sede": "VIA RAFFAELE SANZIO, SNC - Follonica (GR)",
+        "Base Vasca": "25m",
+        "Categorie Ammesse": "Esordienti A, Esordienti B",
+        "Inizio/Chiusura iscrizioni": "01/01 - 15/02",
+        "Tempi Limite": "NO"
+      },
+      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUxMDkzLnBkZg==",
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/151093:nazionali.html",
+      "firstSeen": "2026-12-29T01:41:33.851Z"
     },
     {
       "id": "151059",
