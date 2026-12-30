@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-30T05:51:02.198Z",
+  "updatedAt": "2026-12-30T13:57:53.084Z",
   "sector": "agonisti",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html",
-  "count": 414,
+  "count": 415,
   "detailErrors": 0,
   "events": [
     {
@@ -10558,6 +10558,39 @@
       "firstSeen": "2026-11-25T20:41:47.474Z"
     },
     {
+      "id": "150988",
+      "title": "Winter Swimming Esordienti B",
+      "dateStart": "2027-01-24",
+      "dateEnd": "2027-01-24",
+      "citta": "Oristano",
+      "provincia": "OR",
+      "comitato": "sardegna",
+      "vasca": "Vasca da 25m",
+      "tipo": "Extrafederale",
+      "categorie": "Esordienti B",
+      "organizzazione": "CENTRO SPORTIVO ELEONORA D'ARBOREA SOCIETA' SPORTIVA DILETTANTISTICA A R.L.",
+      "impianto": "IMPIANTO SPORTIVO COMUNALE SA RODIA",
+      "indirizzo": "VIALE DELLA REPUBBLICA, 54 - Oristano (OR)",
+      "iscrizioni": "04/01 - 16/01",
+      "tempiLimite": "NO",
+      "info": {
+        "Competizione": "Extrafederale",
+        "Comitato": "COMITATO REGIONALE SARDEGNA",
+        "Organizzazione": "CENTRO SPORTIVO ELEONORA D'ARBOREA SOCIETA' SPORTIVA DILETTANTISTICA A R.L.",
+        "Impianto": "IMPIANTO SPORTIVO COMUNALE SA RODIA",
+        "Sede": "VIALE DELLA REPUBBLICA, 54 - Oristano (OR)",
+        "Base Vasca": "25m",
+        "Categorie Ammesse": "Esordienti B",
+        "Inizio/Chiusura iscrizioni": "04/01 - 16/01",
+        "Tempi Limite": "NO"
+      },
+      "locandinaUrl": null,
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150988:winter-swimming-esordienti-b.html",
+      "firstSeen": "2026-12-30T13:57:53.084Z"
+    },
+    {
       "id": "148831",
       "title": "15° TROFEO DI NUOTO SIS ROMA 2027 - EDIZIONE INVERNALE",
       "dateStart": "2027-01-30",
@@ -10604,7 +10637,7 @@
       "organizzazione": "A.S.D. SIENA NUOTO",
       "impianto": "PISCINA ACQUACALDA",
       "indirizzo": "VIA BANCHI, SNC - Siena (SI)",
-      "iscrizioni": "29/12 - 29/12",
+      "iscrizioni": "30/12 - 30/12",
       "tempiLimite": "NO",
       "info": {
         "Competizione": "Extrafederale",
@@ -10614,7 +10647,7 @@
         "Sede": "VIA BANCHI, SNC - Siena (SI)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Esordienti A, Esordienti B, Assoluti",
-        "Inizio/Chiusura iscrizioni": "29/12 - 29/12",
+        "Inizio/Chiusura iscrizioni": "30/12 - 30/12",
         "Tempi Limite": "NO"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMzM5LnBkZg==",
