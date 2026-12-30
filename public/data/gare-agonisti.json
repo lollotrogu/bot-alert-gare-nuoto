@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-29T23:22:02.574Z",
+  "updatedAt": "2026-12-30T05:51:02.198Z",
   "sector": "agonisti",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html",
-  "count": 413,
+  "count": 414,
   "detailErrors": 0,
   "events": [
     {
@@ -8649,6 +8649,38 @@
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150600:grand-prix-speedo-2026-2027-5°-memorial-enrico-ornati.html",
       "firstSeen": "2026-11-25T20:41:47.474Z"
+    },
+    {
+      "id": "151112",
+      "title": "Raduno Regionale Jun./Cad./Sen.",
+      "dateStart": "2027-01-09",
+      "dateEnd": "2027-01-09",
+      "citta": "Messina",
+      "provincia": "ME",
+      "comitato": "sicilia",
+      "vasca": "Vasca da 25m",
+      "tipo": "Federale",
+      "categorie": "Seniores, Cadetti, Juniores",
+      "organizzazione": "COMITATO REGIONALE SICILIA",
+      "impianto": "CITTADELLA SPORTIVA UNIVERSITARIA",
+      "indirizzo": "VIA PALATUCCI, 13 - Messina (ME)",
+      "iscrizioni": "30/12 - 04/01",
+      "tempiLimite": "NO",
+      "info": {
+        "Competizione": "Federale",
+        "Organizzazione": "COMITATO REGIONALE SICILIA",
+        "Impianto": "CITTADELLA SPORTIVA UNIVERSITARIA",
+        "Sede": "VIA PALATUCCI, 13 - Messina (ME)",
+        "Base Vasca": "25m",
+        "Categorie Ammesse": "Seniores, Cadetti, Juniores",
+        "Inizio/Chiusura iscrizioni": "30/12 - 04/01",
+        "Tempi Limite": "NO"
+      },
+      "locandinaUrl": null,
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/151112:raduno-regionale-jun-cad-sen.html",
+      "firstSeen": "2026-12-30T05:51:02.198Z"
     },
     {
       "id": "150236",
