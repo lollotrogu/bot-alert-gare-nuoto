@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-30T13:57:38.308Z",
+  "updatedAt": "2026-12-30T23:28:16.266Z",
   "sector": "master",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html",
-  "count": 65,
+  "count": 66,
   "detailErrors": 0,
   "events": [
     {
@@ -1354,6 +1354,36 @@
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150179:11°-trofeo-sprint-di-chiavari.html",
       "firstSeen": "2026-11-25T13:42:34.440Z"
+    },
+    {
+      "id": "150183",
+      "title": "12° Trofeo Citta`di Portici",
+      "dateStart": "2027-01-24",
+      "dateEnd": "2027-01-24",
+      "citta": "Portici",
+      "provincia": "NA",
+      "comitato": "campania",
+      "vasca": "Vasca da 25m",
+      "tipo": "Extrafederale",
+      "categorie": "",
+      "organizzazione": "CENTRO SPORTIVO PORTICI ASD",
+      "impianto": "PISCINA COMUNALE PORTICI",
+      "indirizzo": "VIA A. DE CURTIS, SNC - Portici (NA)",
+      "iscrizioni": "02/01 - 18/01 23:45",
+      "tempiLimite": "SI",
+      "info": {
+        "Organizzazione": "CENTRO SPORTIVO PORTICI ASD",
+        "Impianto": "PISCINA COMUNALE PORTICI",
+        "Sede": "VIA A. DE CURTIS, SNC - Portici (NA)",
+        "Base Vasca": "25",
+        "Tempi Limite": "SI",
+        "Inizio/Chiusura iscrizioni": "02/01 - 18/01 23:45"
+      },
+      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwMTgzLnBkZg==",
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/master/circuito-supermaster/eventi-circuito-supermaster.html#/risultati/150183:evento.html",
+      "firstSeen": "2026-12-30T23:28:16.266Z"
     },
     {
       "id": "150177",

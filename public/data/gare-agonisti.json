@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-30T13:57:53.084Z",
+  "updatedAt": "2026-12-30T23:28:33.224Z",
   "sector": "agonisti",
   "season": "2026",
   "source": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html",
-  "count": 415,
+  "count": 416,
   "detailErrors": 0,
   "events": [
     {
@@ -10703,7 +10703,7 @@
       "organizzazione": "ZERO9 TEAM S.S.D. A R.L.",
       "impianto": "ZERO9",
       "indirizzo": "VIA CINA, 91 - Roma (RM)",
-      "iscrizioni": "25/11 - 29/12",
+      "iscrizioni": "25/11 - 30/12",
       "tempiLimite": "SI",
       "info": {
         "Competizione": "Extrafederale",
@@ -10713,7 +10713,7 @@
         "Sede": "VIA CINA, 91 - Roma (RM)",
         "Base Vasca": "25m",
         "Categorie Ammesse": "Assoluti",
-        "Inizio/Chiusura iscrizioni": "25/11 - 29/12",
+        "Inizio/Chiusura iscrizioni": "25/11 - 30/12",
         "Tempi Limite": "SI"
       },
       "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUwNzI3LnBkZg==",
@@ -10979,6 +10979,39 @@
       "risultatiUrl": null,
       "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/150747:xi-trofeo-giovani-speranze.html",
       "firstSeen": "2026-12-08T01:44:24.483Z"
+    },
+    {
+      "id": "151108",
+      "title": "XXVI MEMORIAL BELCARI",
+      "dateStart": "2027-01-31",
+      "dateEnd": "2027-01-31",
+      "citta": "Pontedera",
+      "provincia": "PI",
+      "comitato": "toscana",
+      "vasca": "Vasca da 25m",
+      "tipo": "Extrafederale",
+      "categorie": "Esordienti A, Esordienti B",
+      "organizzazione": "DIMENSIONE NUOTO PONTEDERA ASSOCIAZIONE SPORTIVA DILETT.",
+      "impianto": "Nuova Piscina Comunale presso Teatro ERA",
+      "indirizzo": "Via Indipendenza , snc - Pontedera (PI)",
+      "iscrizioni": "30/12 - 26/01",
+      "tempiLimite": "NO",
+      "info": {
+        "Competizione": "Extrafederale",
+        "Comitato": "COMITATO REGIONALE TOSCANA",
+        "Organizzazione": "DIMENSIONE NUOTO PONTEDERA ASSOCIAZIONE SPORTIVA DILETT.",
+        "Impianto": "Nuova Piscina Comunale presso Teatro ERA",
+        "Sede": "Via Indipendenza , snc - Pontedera (PI)",
+        "Base Vasca": "25m",
+        "Categorie Ammesse": "Esordienti A, Esordienti B",
+        "Inizio/Chiusura iscrizioni": "30/12 - 26/01",
+        "Tempi Limite": "NO"
+      },
+      "locandinaUrl": "https://www.federnuoto.it/component/solrconnect/download.html?file=L3Zhci93d3cvZmluX2ZpbGVzL2V2ZW50aS8wMDAwMTUxMTA4LnBkZg==",
+      "iscrizioniUrl": "http://portale.federnuoto.it/",
+      "risultatiUrl": null,
+      "url": "https://www.federnuoto.it/home/nuoto/calendario-nazionale-nuoto/calendario-nazionale-nuoto-2026-2027.html#/risultati/151108:xxvi-memorial-belcari.html",
+      "firstSeen": "2026-12-30T23:28:33.224Z"
     },
     {
       "id": "150798",
